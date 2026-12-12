@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ACER - Beauty of Japan</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Ensure galleries are hidden by default; JS will reveal them by setting inline styles */
+    .place-gallery { display: none; opacity: 0; transition: opacity 180ms ease-in-out; }
+  </style>
+</head>
+<body>
+  <nav class="navigation">
+    <div class="nav-container">
+      <div class="logo-container">
+        <img class="logo" src="1.jpg" alt="ACER Logo">
+      </div>
+      <ul class="menu">
+        <li><a href="#Home" class="menu-link">Home</a></li>
+        <li><a href="#About" class="menu-link">About</a></li>
+        <li><a href="#Album" class="menu-link">Album</a></li>
+        <li><a href="#History" class="menu-link">History</a></li>
+        <li><a href="#Contact" class="menu-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="Home" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1 class="discover-title">Discover</h1>
+        <h2 class="hero-subtitle">Let's Go Discover</h2>
+        <h3 class="hero-description">
+          Ready to plan your new adventure<br>
+          And Experience the Ancients and Diverse<br>
+          Scenery in Japan
+        </h3>
+
+        <div class="hero-buttons">
+          <button class="btn btn-primary">Start Your Journey</button>
+          <button class="btn btn-secondary">Learn More</button>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img class="japan-image" src="3.jpg" alt="Japan Landmarks">
+      </div>
+    </div>
+  </section>
+
+  <section id="About" class="about-section">
+    <div class="about-container">
+      <div class="about-image">
+        <img class="fuji-image" src="4.jpg" alt="Mt. Fuji and Pagoda">
+      </div>
+
+      <div class="about-text">
+        <h2 class="about-title">About ACER</h2>
+        <p class="about-description">
+          Acer objectives are to give you knowledge about<br>
+          the history and pictures of the famous places<br>
+          in Tokyo and Kyoto before you embark on your<br>
+          new journey. Because Acer believes that planning<br>
+          ahead for a journey will not only make it successful<br>
+          but it will also make the experiences and memories unforgettable.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="Album" class="album-section">
+    <div class="album-container">
+      <div class="album-header">
+        <h2 class="discover-title">Explore Our Album</h2>
+        <p class="album-description">Discover the beauty of Tokyo and Kyoto</p>
+      </div>
+
+      <div class="dropdown-container">
+        <!-- City Selection -->
+        <input type="checkbox" id="cityMenu" class="dropdown-toggle-input" />
+        <div class="city-dropdown">
+          <label for="cityMenu" class="dropdown-toggle">
+            <span>Select City</span>
+          </label>
+          <div class="dropdown-menu" aria-hidden="true">
+            <label class="dropdown-item">
+              <input type="radio" name="city" id="city-none" checked />
+              <span>Select a City</span>
+            </label>
+            <label class="dropdown-item">
+              <input type="radio" name="city" id="tokyoChk" />
+              <span>Tokyo</span>
+            </label>
+            <label class="dropdown-item">
+              <input type="radio" name="city" id="kyotoChk" />
+              <span>Kyoto</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Tokyo Districts -->
+        <div class="tokyo-options" aria-hidden="true">
+          <button type="button" class="panel-close" aria-label="Close districts">Close ✕</button>
+          <h3>Tokyo Districts</h3>
+          <ul>
+            <li>
+              <label><input type="radio" name="district" id="tokyo-chiyoda" /> Chiyoda</label>
+              <ul class="sublist chiyoda-places">
+                <li><label><input type="radio" name="place" id="chiyoda-palace" /> Imperial Palace</label></li>
+                <li><label><input type="radio" name="place" id="chiyoda-station" /> Tokyo Station</label></li>
+                <li><label><input type="radio" name="place" id="chiyoda-akihabara" /> Akihabara</label></li>
+              </ul>
+            </li>
+            <li>
+            <li><label><input type="radio" name="district" id="tokyo-chuo" /> Chuo</label>
+              <ul class="sublist chuo-places">
+                <li><label><input type="radio" name="place" id="chuo-ginza" /> Ginza</label></li>
+                <li><label><input type="radio" name="place" id="chuo-hamarikyu" /> Hamarikyu Gardens</label></li>
+                <li><label><input type="radio" name="place" id="chuo-tsukiji" /> Tsukiji Fish Market</label></li>
+                <li><label><input type="radio" name="place" id="chuo-kabukiza" /> Kabukiza</label></li>
+              </ul>
+            </li>
+            <li><label><input type="radio" name="district" id="tokyo-minato" /> Minato</label>
+              <ul class="sublist minato-places">
+                <li><label><input type="radio" name="place" id="minato-nezu" /> Nezu Museum</label></li>
+                <li><label><input type="radio" name="place" id="minato-zojoji" /> Zojoji Temple</label></li>
+                <li><label><input type="radio" name="place" id="minato-tower" /> Tokyo Tower</label></li>
+              </ul>
+            </li>
+            <li><label><input type="radio" name="district" id="tokyo-shinjuku" /> Shinjuku</label>
+              <ul class="sublist shinjuku-places">
+                <li><label><input type="radio" name="place" id="shinjuku-gyoen" /> Gyoen National Garden</label></li>
+                <li><label><input type="radio" name="place" id="shinjuku-kabukicho" /> Kabukicho</label></li>
+                <li><label><input type="radio" name="place" id="shinjuku-goldengai" /> Golden Gai</label></li>
+              </ul>
+            </li>
+            <li><label><input type="radio" name="district" id="tokyo-shibuya" /> Shibuya</label>
+              <ul class="sublist shibuya-places">
+                <li><label><input type="radio" name="place" id="shibuya-crossing" /> Shibuya Crossing</label></li>
+                <li><label><input type="radio" name="place" id="shibuya-hachiko" /> Hachiko Statue</label></li>
+                <li><label><input type="radio" name="place" id="shibuya-meiji" /> Meiji Shrine</label></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kyoto Districts -->
+        <div class="kyoto-options" aria-hidden="true">
+          <button type="button" class="panel-close" aria-label="Close districts">Close ✕</button>
+          <h3>Kyoto Districts</h3>
+          <ul>
+            <li>
+              <label><input type="radio" name="district" id="kyoto-gion" /> Gion</label>
+              <ul class="sublist gion-places">
+                <li><label><input type="radio" name="place" id="gion-yasaka" /> Yasaka Shrine</label></li>
+                <li><label><input type="radio" name="place" id="gion-kenninji" /> Kenninji Temple</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="district" id="kyoto-higashiyama" /> Higashiyama</label>
+              <ul class="sublist higashiyama-places">
+                <li><label><input type="radio" name="place" id="higashiyama-kiyomizu" /> Kiyomizudera Temple</label></li>
+                <li><label><input type="radio" name="place" id="higashiyama-yasakapagoda" /> Yasaka Pagoda</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="district" id="kyoto-ohara" /> Ohara</label>
+              <ul class="sublist ohara-places">
+                <li><label><input type="radio" name="place" id="ohara-jakkoin" /> Jakkoin Temple</label></li>
+                <li><label><input type="radio" name="place" id="ohara-ottonashi" /> Ottonashi Waterfall</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="district" id="kyoto-kurama" /> Kurama</label>
+              <ul class="sublist kurama-places">
+                <li><label><input type="radio" name="place" id="kurama-temple" /> Kuramadera Temple</label></li>
+                <li><label><input type="radio" name="place" id="kurama-tengu" /> Tengu Statue</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="district" id="kyoto-okazaki" /> Okazaki</label>
+              <ul class="sublist okazaki-places">
+                <li><label><input type="radio" name="place" id="okazaki-castle" /> Okazaki Castle</label></li>
+                <li><label><input type="radio" name="place" id="okazaki-daijuji" /> Daijuji Temple</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="district" id="kyoto-fushimi" /> Fushimi</label>
+              <ul class="sublist fushimi-places">
+                <li><label><input type="radio" name="place" id="fushimi-inari" /> Fushimi Inari Shrine</label></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Place Galleries Container -->
+      <div class="galleries-container">
+        <div class="place-gallery imperial-palace-gallery" style="display: none;">
+          <h3 class="gallery-title">Imperial Palace</h3>
+          <div class="gallery-grid">
+            <img src="5.jpg" alt="Imperial Palace Image 1" class="gallery-img">
+            <img src="6.jpg" alt="Imperial Palace Image 2" class="gallery-img">
+            <img src="7.jpg" alt="Imperial Palace Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery tokyo-station-gallery" style="display: none;">
+          <h3 class="gallery-title">Tokyo Station</h3>
+          <div class="gallery-grid">
+            <img src="8.jpg" alt="Tokyo Station Image 1" class="gallery-img">
+            <img src="9.jpg" alt="Tokyo Station Image 2" class="gallery-img">
+            <img src="10.jpg" alt="Tokyo Station Image 3" class="gallery-img">
+            <img src="11.jpg" alt="Tokyo Station Image 4" class="gallery-img">
+            <img src="12.jpg" alt="Tokyo Station Image 5" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery akihabara-gallery" style="display: none;">
+          <h3 class="gallery-title">Akihabara</h3>
+          <div class="gallery-grid">
+            <img src="13.jpg" alt="Akihabara Image 1" class="gallery-img">
+            <img src="14.jpg" alt="Akihabara Image 2" class="gallery-img">
+            <img src="15.jpg" alt="Akihabara Image 3" class="gallery-img">
+            <img src="16.jpg" alt="Akihabara Image 4" class="gallery-img">
+            <img src="17.jpg" alt="Akihabara Image 5" class="gallery-img">
+            <img src="18.jpg" alt="Akihabara Image 6" class="gallery-img">
+            <img src="19.jpg" alt="Akihabara Image 7" class="gallery-img">
+            <img src="20.jpg" alt="Akihabara Image 8" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery ginza-gallery" style="display: none;">
+          <h3 class="gallery-title">Ginza</h3>
+          <div class="gallery-grid">
+            <img src="21.jpg" alt="Ginza Image 1" class="gallery-img">
+            <img src="22.jpg" alt="Ginza Image 2" class="gallery-img">
+            <img src="23.jpg" alt="Ginza Image 3" class="gallery-img">
+            <img src="24.jpg" alt="Ginza Image 4" class="gallery-img">
+            <img src="25.jpg" alt="Ginza Image 5" class="gallery-img">
+            <img src="26.jpg" alt="Ginza Image 6" class="gallery-img">
+            <img src="27.jpg" alt="Ginza Image 7" class="gallery-img">
+            <img src="28.jpg" alt="Ginza Image 8" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery hamarikyu-gallery" style="display: none;">
+          <h3 class="gallery-title">Hamarikyu Gardens</h3>
+          <div class="gallery-grid">
+            <img src="29.jpg" alt="Hamarikyu Gardens Image 1" class="gallery-img">
+            <img src="30.jpg" alt="Hamarikyu Gardens Image 2" class="gallery-img">
+            <img src="31.jpg" alt="Hamarikyu Gardens Image 3" class="gallery-img">
+            <img src="32.jpg" alt="Hamarikyu Gardens Image 4" class="gallery-img">
+            <img src="33.jpg" alt="Hamarikyu Gardens Image 5" class="gallery-img">
+            <img src="34.jpg" alt="Hamarikyu Gardens Image 6" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery tsukiji-gallery" style="display: none;">
+          <h3 class="gallery-title">Tsukiji Fish Market</h3>
+          <div class="gallery-grid">
+            <img src="35.jpg" alt="Tsukiji Fish Market Image 1" class="gallery-img">
+            <img src="36.jpg" alt="Tsukiji Fish Market Image 2" class="gallery-img">
+            <img src="37.jpg" alt="Tsukiji Fish Market Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery kabukiza-gallery" style="display: none;">
+          <h3 class="gallery-title">Kabukiza Theatre</h3>
+          <div class="gallery-grid">
+            <img src="38.jpg" alt="Kabukiza Theatre Image 1" class="gallery-img">
+            <img src="39.jpg" alt="Kabukiza Theatre Image 2" class="gallery-img">
+            <img src="40.jpg" alt="Kabukiza Theatre Image 3" class="gallery-img">
+            <img src="41.jpg" alt="Kabukiza Theatre Image 4" class="gallery-img">
+            <img src="42.jpg" alt="Kabukiza Theatre Image 5" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery nezu-gallery" style="display: none;">
+          <h3 class="gallery-title">Nezu Museum</h3>
+          <div class="gallery-grid">
+            <img src="43.jpg" alt="Nezu Museum Image 1" class="gallery-img">
+            <img src="44.jpg" alt="Nezu Museum Image 2" class="gallery-img">
+            <img src="45.jpg" alt="Nezu Museum Image 3" class="gallery-img">
+            <img src="46.jpg" alt="Nezu Museum Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery zojoji-gallery" style="display: none;">
+          <h3 class="gallery-title">Zojoji Temple</h3>
+          <div class="gallery-grid">
+            <img src="47.jpg" alt="Zojoji Temple Image 1" class="gallery-img">
+            <img src="48.jpg" alt="Zojoji Temple Image 2" class="gallery-img">
+            <img src="49.jpg" alt="Zojoji Temple Image 3" class="gallery-img">
+            <img src="50.jpg" alt="Zojoji Temple Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery tower-gallery" style="display: none;">
+          <h3 class="gallery-title">Tokyo Tower</h3>
+          <div class="gallery-grid">
+            <img src="51.jpg" alt="Tokyo Tower Image 1" class="gallery-img">
+            <img src="52.jpg" alt="Tokyo Tower Image 2" class="gallery-img">
+            <img src="53.jpg" alt="Tokyo Tower Image 3" class="gallery-img">
+            <img src="54.jpg" alt="Tokyo Tower Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery gyoen-gallery" style="display: none;">
+          <h3 class="gallery-title">Gyoen National Garden</h3>
+          <div class="gallery-grid">
+            <img src="55.jpg" alt="Gyoen National Garden Image 1" class="gallery-img">
+            <img src="59.jpg" alt="Gyoen National Garden Image 2" class="gallery-img">
+            <img src="60.jpg" alt="Gyoen National Garden Image 3" class="gallery-img">
+            <img src="61.jpg" alt="Gyoen National Garden Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery kabukicho-gallery" style="display: none;">
+          <h3 class="gallery-title">Kabukicho</h3>
+          <div class="gallery-grid">
+            <img src="62.jpg" alt="Kabukicho Image 1" class="gallery-img">
+            <img src="63.jpg" alt="Kabukicho Image 2" class="gallery-img">
+            <img src="64.jpg" alt="Kabukicho Image 3" class="gallery-img">
+            <img src="65.jpg" alt="Kabukicho Image 4" class="gallery-img">
+            <img src="66.jpg" alt="Kabukicho Image 5" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery goldengai-gallery" style="display: none;">
+          <h3 class="gallery-title">Golden Gai</h3>
+          <div class="gallery-grid">
+            <img src="70.jpg" alt="Golden Gai Image 1" class="gallery-img">
+            <img src="71.jpg" alt="Golden Gai Image 2" class="gallery-img">
+            <img src="72.jpg" alt="Golden Gai Image 3" class="gallery-img">
+            <img src="73.jpg" alt="Golden Gai Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery crossing-gallery" style="display: none;">
+          <h3 class="gallery-title">Shibuya Crossing</h3>
+          <div class="gallery-grid">
+            <img src="74.jpg" alt="Shibuya Crossing Image 1" class="gallery-img">
+            <img src="75.jpg" alt="Shibuya Crossing Image 2" class="gallery-img">
+            <img src="76.jpg" alt="Shibuya Crossing Image 3" class="gallery-img">
+            <img src="77.jpg" alt="Shibuya Crossing Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery hachiko-gallery" style="display: none;">
+          <h3 class="gallery-title">Hachiko Statue</h3>
+          <div class="gallery-grid">
+            <img src="78.jpg" alt="Hachiko Statue Image 1" class="gallery-img">
+            <img src="79.jpg" alt="Hachiko Statue Image 2" class="gallery-img">
+            <img src="80.jpg" alt="Hachiko Statue Image 3" class="gallery-img">
+            <img src="81.jpg" alt="Hachiko Statue Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery meiji-gallery" style="display: none;">
+          <h3 class="gallery-title">Meiji Shrine</h3>
+          <div class="gallery-grid">
+            <img src="82.jpg" alt="Meiji Shrine Image 1" class="gallery-img">
+            <img src="83.jpg" alt="Meiji Shrine Image 2" class="gallery-img">
+            <img src="84.jpg" alt="Meiji Shrine Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery yasaka-gallery" style="display: none;">
+          <h3 class="gallery-title">Yasaka Shrine</h3>
+          <div class="gallery-grid">
+            <img src="85.jpg" alt="Yasaka Shrine Image 1" class="gallery-img">
+            <img src="87.jpg" alt="Yasaka Shrine Image 2" class="gallery-img">
+            <img src="88.jpg" alt="Yasaka Shrine Image 3" class="gallery-img">
+            <img src="89.jpg" alt="Yasaka Shrine Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery kenninji-gallery" style="display: none;">
+          <h3 class="gallery-title">Kenninji Temple</h3>
+          <div class="gallery-grid">
+            <img src="90.jpg" alt="Kenninji Temple Image 1" class="gallery-img">
+            <img src="91.jpg" alt="Kenninji Temple Image 2" class="gallery-img">
+            <img src="92.jpg" alt="Kenninji Temple Image 3" class="gallery-img">
+            <img src="93.jpg" alt="Kenninji Temple Image 4" class="gallery-img">
+            <img src="93.1.jpg" alt="Kenninji Temple Image 5" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery kiyomizu-gallery" style="display: none;">
+          <h3 class="gallery-title">Kiyomizudera Temple</h3>
+          <div class="gallery-grid">
+            <img src="94.jpg" alt="Kiyomizudera Image 1" class="gallery-img">
+            <img src="95.jpg" alt="Kiyomizudera Image 2" class="gallery-img">
+            <img src="96.jpg" alt="Kiyomizudera Image 3" class="gallery-img">
+            <img src="97.jpg" alt="Kiyomizudera Image 4" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery yasaka-pagoda-gallery" style="display: none;">
+          <h3 class="gallery-title">Yasaka Pagoda</h3>
+          <div class="gallery-grid">
+            <img src="98.jpg" alt="Yasaka Pagoda Image 1" class="gallery-img">
+            <img src="99.jpg" alt="Yasaka Pagoda Image 2" class="gallery-img">
+            <img src="100.jpg" alt="Yasaka Pagoda Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery jakkoin-gallery" style="display: none;">
+          <h3 class="gallery-title">Jakkoin Temple</h3>
+          <div class="gallery-grid">
+            <img src="101.jpg" alt="Jakkoin Temple Image 1" class="gallery-img">
+            <img src="102.jpg" alt="Jakkoin Temple Image 2" class="gallery-img">
+            <img src="103.jpg" alt="Jakkoin Temple Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery ottonashi-gallery" style="display: none;">
+          <h3 class="gallery-title">Otonashi Waterfall</h3>
+          <div class="gallery-grid">
+            <img src="104.jpg" alt="Otonashi Waterfall Image 1" class="gallery-img">
+            <img src="105.jpg" alt="Otonashi Waterfall Image 2" class="gallery-img">
+            <img src="106.jpg" alt="Otonashi Waterfall Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery kuramadera-gallery" style="display: none;">
+          <h3 class="gallery-title">Kuramadera Temple</h3>
+          <div class="gallery-grid">
+            <img src="107.jpg" alt="Kuramadera Temple Image 1" class="gallery-img">
+            <img src="108.jpg" alt="Kuramadera Temple Image 2" class="gallery-img">
+            <img src="109.jpg" alt="Kuramadera Temple Image 3" class="gallery-img">
+            
+          </div>
+        </div>
+        <div class="place-gallery tengu-gallery" style="display: none;">
+          <h3 class="gallery-title">Tengu Statue</h3>
+          <div class="gallery-grid">
+            <img src="110.jpg" alt="Tengu Statue Image 1" class="gallery-img">
+            <img src="111.jpg" alt="Tengu Statue Image 2" class="gallery-img">
+            <img src="112.jpg" alt="Tengu Statue Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery okazaki-castle-gallery" style="display: none;">
+          <h3 class="gallery-title">Okazaki Castle</h3>
+          <div class="gallery-grid">
+            <img src="113.jpg" alt="Okazaki Castle Image 1" class="gallery-img">
+            <img src="114.jpg" alt="Okazaki Castle Image 2" class="gallery-img">
+            <img src="115.jpg" alt="Okazaki Castle Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery daijuji-gallery" style="display: none;">
+          <h3 class="gallery-title">Daijuji Temple</h3>
+          <div class="gallery-grid">
+            <img src="116.jpg" alt="Daijuji Temple Image 1" class="gallery-img">
+            <img src="117.jpg" alt="Daijuji Temple Image 2" class="gallery-img">
+            <img src="118.jpg" alt="Daijuji Temple Image 3" class="gallery-img">
+          </div>
+        </div>
+        <div class="place-gallery fushimi-gallery" style="display: none;">
+          <h3 class="gallery-title">Fushimi Inari Shrine</h3>
+          <div class="gallery-grid">
+            <img src="119.jpg" alt="Fushimi Inari Image 1" class="gallery-img">
+            <img src="120.jpg" alt="Fushimi Inari Image 2" class="gallery-img">
+            <img src="121.jpg" alt="Fushimi Inari Image 3" class="gallery-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="History" class="history-section">
+    <div class="history-container">
+  <div class="history-header">
+    <h2 class="discover-title">History</h2>
+  </div>
+  <div class="dropdown-container">
+    <p class="history-description">Learn about the rich history of Tokyo and Kyoto</p>
+    <!-- City Selection Dropdown (starts here) -->
+    <input type="checkbox" id="historyCityMenu" class="dropdown-toggle-input" />
+    <div class="history-dropdown">
+          <label for="historyCityMenu" class="dropdown-toggle">
+            <span>Select City</span>
+          </label>
+          <div class="dropdown-menu" aria-hidden="true">
+            <label class="dropdown-item">
+              <input type="radio" name="history-city" id="history-city-none" checked />
+              <span>Select a City</span>
+            </label>
+            <label class="dropdown-item">
+              <input type="radio" name="history-city" id="history-tokyoChk" />
+              <span>Tokyo</span>
+            </label>
+            <label class="dropdown-item">
+              <input type="radio" name="history-city" id="history-kyotoChk" />
+              <span>Kyoto</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Tokyo History Districts -->
+        <div class="tokyo-options history-options" aria-hidden="true">
+          <button type="button" class="panel-close" aria-label="Close districts">Close ✕</button>
+          <h3>Tokyo Districts</h3>
+          <ul>
+            <li>
+              <label><input type="radio" name="history-district" id="history-tokyo-chiyoda" /> Chiyoda</label>
+              <ul class="sublist history-chiyoda-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-chiyoda-palace" /> Imperial Palace</label></li>
+                <li><label><input type="radio" name="history-place" id="history-chiyoda-station" /> Tokyo Station</label></li>
+                <li><label><input type="radio" name="history-place" id="history-chiyoda-akihabara" /> Akihabara</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-tokyo-chuo" /> Chuo</label>
+              <ul class="sublist history-chuo-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-chuo-ginza" /> Ginza</label></li>
+                <li><label><input type="radio" name="history-place" id="history-chuo-hamarikyu" /> Hamarikyu Gardens</label></li>
+                <li><label><input type="radio" name="history-place" id="history-chuo-tsukiji" /> Tsukiji Fish Market</label></li>
+                <li><label><input type="radio" name="history-place" id="history-chuo-kabukiza" /> Kabukiza</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-tokyo-minato" /> Minato</label>
+              <ul class="sublist history-minato-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-minato-nezu" /> Nezu Museum</label></li>
+                <li><label><input type="radio" name="history-place" id="history-minato-zojoji" /> Zojoji Temple</label></li>
+                <li><label><input type="radio" name="history-place" id="history-minato-tower" /> Tokyo Tower</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-tokyo-shinjuku" /> Shinjuku</label>
+              <ul class="sublist history-shinjuku-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-shinjuku-gyoen" /> Gyoen National Garden</label></li>
+                <li><label><input type="radio" name="history-place" id="history-shinjuku-kabukicho" /> Kabukicho</label></li>
+                <li><label><input type="radio" name="history-place" id="history-shinjuku-goldengai" /> Golden Gai</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-tokyo-shibuya" /> Shibuya</label>
+              <ul class="sublist history-shibuya-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-shibuya-crossing" /> Shibuya Crossing</label></li>
+                <li><label><input type="radio" name="history-place" id="history-shibuya-hachiko" /> Hachiko Statue</label></li>
+                <li><label><input type="radio" name="history-place" id="history-shibuya-meiji" /> Meiji Shrine</label></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kyoto History Districts -->
+        <div class="kyoto-options history-options" aria-hidden="true">
+          <button type="button" class="panel-close" aria-label="Close districts">Close ✕</button>
+          <h3>Kyoto Districts</h3>
+          <ul>
+            <li>
+              <label><input type="radio" name="history-district" id="history-kyoto-gion" /> Gion</label>
+              <ul class="sublist history-gion-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-gion-yasaka" /> Yasaka Shrine</label></li>
+                <li><label><input type="radio" name="history-place" id="history-gion-kenninji" /> Kenninji Temple</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-kyoto-higashiyama" /> Higashiyama</label>
+              <ul class="sublist history-higashiyama-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-higashiyama-kiyomizu" /> Kiyomizudera Temple</label></li>
+                <li><label><input type="radio" name="history-place" id="history-higashiyama-yasakapagoda" /> Yasaka Pagoda</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-kyoto-ohara" /> Ohara</label>
+              <ul class="sublist history-ohara-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-ohara-jakkoin" /> Jakkoin Temple</label></li>
+                <li><label><input type="radio" name="history-place" id="history-ohara-ottonashi" /> Ottonashi Waterfall</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-kyoto-kurama" /> Kurama</label>
+              <ul class="sublist history-kurama-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-kurama-temple" /> Kuramadera Temple</label></li>
+                <li><label><input type="radio" name="history-place" id="history-kurama-tengu" /> Tengu Statue</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-kyoto-okazaki" /> Okazaki</label>
+              <ul class="sublist history-okazaki-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-okazaki-castle" /> Okazaki Castle</label></li>
+                <li><label><input type="radio" name="history-place" id="history-okazaki-daijuji" /> Daijuji Temple</label></li>
+              </ul>
+            </li>
+            <li>
+              <label><input type="radio" name="history-district" id="history-kyoto-fushimi" /> Fushimi</label>
+              <ul class="sublist history-fushimi-places" style="display: none;">
+                <li><label><input type="radio" name="history-place" id="history-fushimi-inari" /> Fushimi Inari Shrine</label></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Featured History (image + text). Hidden by default and shown when Imperial Palace is selected -->
+      <div class="featured-history">
+        <h1>Imperial Palace</h1>
+        <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="5.jpg" alt="Imperial Palace" class="featured-image" />
+            <p class="featured-caption">The Imperial Palace - A symbol of Japan's rich heritage</p>
+          </div>
+          <div class="featured-text">
+            <br>
+            <h3><b>Origins as Edo Castle</b></h3>
+            <br>
+            <p>The Imperial Palace is located on the site of <b>Edo Castle</b>, which was built in <b>1457</b> by Ota Dokan. It became the political center of Japan when <b>Tokugawa Ieyasu</b> established the Tokugawa shogunate in <b>1603</b>. Over the next 260 years, Edo Castle expanded significantly, becoming a symbol of power and culture during the <b>Edo period</b>. The castle featured multiple sections, including the Honmaru, Ninomaru, and Sannomaru, and was known for its impressive architecture and luxurious decorations.<br>
+            <br>
+            <h3><b>Transition to the Imperial Palace</b></h3>
+            <br>
+            <p>In <b>1868</b>, following the Meiji Restoration, the shogunate was overthrown, and the capital was moved from Kyoto to Tokyo. The castle was renamed the <b>Imperial Palace</b> (Kōkyo) and became the official residence of the Emperor of Japan. During this period, the palace symbolized Japan's modernization and underwent various architectural changes, including the construction of the <b>New Palace</b> in <b>1888</b>, which blended traditional Japanese and Western architectural styles.<br>
+           <br>
+            <h3> <b>World War II and Reconstruction</b><br> </h3>
+            <br>
+            The Imperial Palace suffered significant damage during <b>World War II</b>, leading to its reconstruction in a similar style post-war. The current palace retains elements of its historical architecture while incorporating modern features. The palace grounds cover approximately <b>20%</b> of the southern part of <b>Chiyoda Ward</b> in Tokyo and include beautiful gardens and iconic structures, such as the <b>Nijubashi Bridge</b> and the <b>East Gardens.</b><br>
+            <br>
+            <h3><b>Cultural Significance</b></h3>
+            <br>
+            Today, the Imperial Palace remains a vital symbol of the Japanese monarchy, which is the oldest hereditary monarchy in the world. It serves as the venue for various state ceremonies and imperial events, reflecting Japan's rich cultural heritage. The palace is surrounded by lush gardens and moats, providing a tranquil escape from the bustling city life. While the inner grounds are generally closed to the public, guided tours are available, allowing visitors to appreciate the historical and architectural significance of this iconic site. The Imperial Palace continues to attract visitors from around the world, offering a glimpse into Japan's past and its enduring traditions.</p>
+            <br>
+          </div>
+        </div>
+      </div>
+
+   
+      
+        <div class="history-content tokyo-station-history" style="display: none;">
+          <h1>Tokyo Station</h1>
+          <div class="featured-inner">
+            <div class="featured-image-container">
+              <img src="8.jpg" alt="Tokyo Station" class="featured-image" />
+              <p class="featured-caption">Tokyo Station — historic red-brick terminal</p>
+            </div>
+
+            <div class="featured-text">
+              <br>
+              <h3><b>Construction and Design</b></h3>
+              <br>
+              <p>
+                Tokyo Station was officially commissioned in 1890 during the Meiji Period, a time when Japan was modernizing its infrastructure. The station was designed by Tatsuno Kingo, who incorporated Western architectural styles into the design, resulting in the iconic red brick facade and domes that characterize the station today. The construction took six years, and the station opened its doors on December 20, 1914.
+              </p>
+              <br>
+              <h3><b>Major Historical Events</b></h3>
+              <br>
+              <p>
+                <b>Great Kanto Earthquake (1923)</b>: Just nine years after its opening, Tokyo Station survived the devastating earthquake with minimal damage, serving as a temporary shelter for those displaced by the disaster.
+              </p>
+              <p>
+                <b>World War II:</b> The station suffered significant damage during the air raids on Tokyo in 1945, losing its domed roofs and much of the third floor. However, it was quickly rebuilt, with a new terminal known as the Yaesu Terminal constructed shortly after the war.
+              </p>
+              <p>
+                <b>Shinkansen Era (1964):</b> The opening of the Tōkaidō Shinkansen in 1964 marked a new era for Tokyo Station, establishing it as a major hub for high-speed rail travel across Japan.
+              </p>
+              <br>
+              <h3><b>Restoration and Cultural Significance</b></h3>
+              <br>
+              <p>
+                In the early 2000s, Tokyo Station was designated as an Important Cultural Property of Japan. A major restoration project began in 2007, aiming to restore the station to its original 1914 appearance, including the reconstruction of the domed roofs that had been lost during the war. This restoration was completed in 2012, preserving the station's historical and architectural significance.
+              </p>
+              <br>
+              <h3><b>Current Role</b></h3>
+              <br>
+              <p>
+                Today, Tokyo Station is one of the busiest railway stations in the world, handling approximately 460,000 passengers daily. It serves as a central hub for both conventional and Shinkansen lines, connecting Tokyo to various regions across Japan. The station's architectural beauty and historical importance make it a symbol of modern Japanese culture and a vital part of the nation's transportation infrastructure. Tokyo Station continues to be a focal point of travel and commerce in Japan, reflecting the country's growth and modernization over the past century.
+              <br></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="akihabara-history" style="display: none;">
+          <h1>Akihabara</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="13.jpg" alt="Akihabara" class="featured-image" />
+            <p class="featured-caption">Akihabara — The Electric Town</p>
+          </div>
+
+          <div class="featured-text">
+            <br>
+            <p><h3><b>Origins in the Edo Period</b></h3>
+              <br>
+          Akihabara (秋葉原) originally served as a residential area for lower-class samurai during the Edo period (1603–1868). Its strategic location made it a passageway between Edo (modern-day Tokyo) and northern Japan. However, frequent fires plagued the area, leading to the establishment of Chinkasha, a shrine dedicated to Akiba Daigongen, a deity believed to protect against fire. This shrine was built after a devastating fire in 1869, and the area gradually became known as Akihabara, derived from "Akibagahara" (秋葉ヶ原). <br>
+
+              <br>
+             <h3><b>Development into Electric Town</b></h3>
+             <br>
+          The opening of Akihabara Station in 1888 marked a significant turning point, transforming the area into a bustling market for vegetables and fruits. However, it was after World War II that Akihabara began to gain its reputation as "Electric Town" (電気街, Denki Gai). As soldiers returned home, many engineers and mechanics found work in the burgeoning electronics industry. The introduction of radios, which became immensely popular, helped establish Akihabara as a center for electronic goods.<br>
+            <br>
+             <h3><b>The Rise of Otaku Culture</b></h3> 
+             <br>
+          By the 1960s and 70s, Akihabara had solidified its status as a hub for electronics, with numerous shops specializing in radios, appliances, and later, personal computers. The area became a haven for tech enthusiasts and hobbyists, who flocked to its stores for unique components and gadgets. As Japan's economy boomed, Akihabara evolved further, incorporating elements of otaku culture, including anime and manga.<br>
+            <br>
+              <h3><b>Modern Akihabara</b></h3>
+              <br>
+          Today, Akihabara is internationally recognized as the epicenter of otaku culture, featuring a vibrant mix of anime, manga, video games, and electronics. The streets are lined with shops selling everything from the latest gadgets to rare collectibles, and the area is famous for its maid cafés and themed restaurants. Akihabara continues to attract tourists and locals alike, serving as a cultural landmark that embodies the fusion of technology and fandom.<br>
+          In summary, Akihabara's history reflects its transformation from a fire-prone residential area to a thriving center of technology and pop culture, making it a unique and iconic part of Tokyo's landscape.</p>
+          <br>
+        </div>
+          </div>
+        </div>
+    
+        <div class="ginza-history" style="display: none;">
+          <h1>Ginza</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="21.jpg" alt="Ginza" class="featured-image" />
+            <p class="featured-caption">Ginza — Tokyo's Premier Shopping District</p>
+          </div>
+
+          <div class="featured-text">
+            <br><p>
+            <h3><b>Origins in the Edo Period</b></h3>
+            <br>
+        Ginza's history dates back to the <b>Edo period (1603-1868)</b> when it was established as a site for a silver coin mint, known as the <b>Ginza Yakusho</b>. The name "Ginza" literally means "silver mint," derived from its role in producing silver coins for the Tokugawa shogunate. The mint was moved to this location in <b>1612</b>>, and the area became known for its economic activity related to silver and other precious metals.<br>
+          <br>
+
+             <h3><b>Development and Modernization</b></h3>   
+             <br>    
+        In <b>1872</b>>, a devastating fire destroyed much of Ginza, prompting the Meiji government to redesign the area as a model of modernization. Under the guidance of foreign architects, including <b>Thomas Waters</b>>, Ginza was rebuilt with wider streets and Western-style brick buildings, marking a significant shift from traditional Japanese architecture to a more modern urban landscape. This redevelopment aimed to create a shopping promenade that would attract both locals and foreigners, leading to Ginza's emergence as a commercial hub.<br>
+              <br>
+
+            <h3><b>Cultural Significance</b></h3>
+            <br>
+        Throughout the <b>Taisho (1912-1926)</b>> and <b>Showa (1926-1989)</b>> eras, Ginza flourished as a center of culture and fashion. It became known for its upscale department stores, boutiques, and restaurants, solidifying its reputation as one of the most luxurious shopping districts in the world. The area also became a popular destination for leisure activities, with the term <b>"ginbura"</b>> (meaning "to stroll around Ginza") emerging to describe the leisurely exploration of the district.<br>
+            <br>
+
+            <h3><b>Contemporary Ginza</b></h3>
+            <br>
+        Today, Ginza is recognized for its blend of traditional and modern elements, housing historic department stores alongside contemporary fashion brands and gourmet dining options. The district continues to evolve, with new developments like <b>Ginza Six</b>>, a large shopping complex that caters to a global audience, while still preserving its rich heritage.<br>
+        Ginza's history is a testament to its resilience and adaptability, making it a vibrant and essential part of Tokyo's cultural and economic landscape.
+
+            </p>
+            
+          </div>
+          </div>
+        </div>
+
+        <div class="hamarikyu-gardens-history" style="display: none;">
+          <h1>Hamarikyu Gardens</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="29.jpg" alt="Hamarikyu Gardens" class="featured-image" />
+            <p class="featured-caption">Hamarikyu Gardens — A Historic Edo Period Garden</p>
+          </div>
+
+          <div class="featured-text">
+           <p>
+            <br>
+            <h3><b>Origins and Edo Period</b></h3>
+          <b>Feudal Villa:</b> Hama-rikyū Gardens (浜離宮恩賜庭園) was established in the 17th century as a villa for the Tokugawa shogunate. The site was originally a falconry ground used by the shōgun, particularly during the reign of Tokugawa Ieyasu and his successors. <br>
+          <b>Construction:</b> In 1654, Tokugawa Tsunashige, the third son of Shōgun Tokugawa Iemitsu, received permission to reclaim land from Edo Bay, where he built a villa named Kofu Hamayashiki. This estate was later expanded and became a secondary residence for the shōgun.<br>
+            <br>
+
+            <h3><b>Transformation and Imperial Era</b></h3>
+          <b>Imperial Ownership:</b>> After the Meiji Restoration in 1868, the gardens were transferred to the Imperial family and renamed Hamarikyu. The gardens served as a retreat for the imperial family until they were handed over to the city of Tokyo in 1945. <br>
+          <b>Public Opening:</b>> Following extensive damage during World War II, Hama-rikyū Gardens underwent restoration and was opened to the public on April 1, 1946. The restoration aimed to preserve the garden's Edo essence while making it accessible to the public.<br>
+            <br>
+
+           <h3><b>Unique Features</b></h3>
+          <b>Tidal Pond:</b>> One of the garden's most distinctive features is its tidal pond, which is directly connected to Tokyo Bay. This allows the water level to rise and fall with the tides, creating a dynamic ecosystem that supports various aquatic life. <br>
+          <b>Cultural Significance:</b>> The gardens are recognized as a special important cultural property of Japan, showcasing traditional Japanese landscaping and design elements, including cherry and plum trees that bloom in spring.
+            <br>
+            </p>
+          </div>
+          </div>
+        </div>
+
+        <div class="tsukiji-fish-market-history" style="display: none;">
+          <h1>Tsukiji Fish Market</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="37.jpg" alt="Tsukiji Fish Market" class="featured-image" />
+            <p class="featured-caption">Tsukiji Fish Market — The World's Largest Wholesale Fish Market</p>
+          </div>
+
+          <div class="featured-text">
+           <p>
+            <br>
+        <h3><b>Ogriins in the Edo Period</b></h3>
+            <br>
+
+      The land where Tsukiji Fish Market is located was reclaimed during the Edo period (1603-1868) after the Great Fire of Meireki in 1657. The area was named "Tsukiji," meaning "constructed land." Initially, the fish market was established in the Nihonbashi district, where it served as a central hub for fish trade, strategically located near the Sumida River and Edo Castle.<br>
+        <br>
+
+        <h3><b>Relocation to Tsukiji</b></h3>   
+        <br>
+            
+      In 1923, the Great Kanto Earthquake devastated Tokyo, including the Nihonbashi Fish Market. Following this disaster, the market was relocated to Tsukiji, where it officially opened on February 11, 1935. The new market quickly became a vital center for fishmongers and sushi restaurateurs, known for its bustling atmosphere and the famous tuna auctions that drew crowds from all over.<br>
+        <br>
+
+        <h3><b>Growth and Cultural Significance</b></h3>
+        <br>
+
+      Throughout the years, Tsukiji Fish Market grew in prominence, becoming a symbol of Tokyo's culinary scene. It was not only a wholesale market but also a popular destination for tourists and locals alike, offering a variety of seafood and culinary experiences. The market was often referred to as "Tokyo's Kitchen," reflecting its integral role in the city's food culture.<br>
+        <br>
+
+        <h3><b>Transition to Toyosu Market</b></h3>
+        <br>
+
+      In 2018, the wholesale operations of Tsukiji Fish Market were moved to the newly constructed Toyosu Market, located about 3 kilometers southeast of Tsukiji. This transition was part of a long-planned relocation to modernize the facilities and improve food safety standards. While the inner market moved, the outer market of Tsukiji remains operational, continuing to serve the public with fresh seafood and local delicacies.<br>
+        <br>
+
+        <h3><b>Current Status</b></h3>
+        <br>
+
+      Today, the outer market of Tsukiji still thrives, attracting visitors who wish to experience the vibrant atmosphere and taste the fresh offerings. Although the inner market has relocated, Tsukiji's legacy as a historical and cultural landmark in Tokyo endures, celebrated for its contributions to the city's culinary heritage. <br>
+      In summary, the Tsukiji Fish Market's history is a testament to Tokyo's evolving food culture, from its Edo period origins to its modern-day significance as a culinary destination.
+            <br>
+          </p>
+          </div>
+          </div>
+        </div>
+
+        <div class="kabukiza-history" style="display: none;">
+          <h1>Kabukiza</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="38.jpg" alt="Kabukiza" class="featured-image" />
+            <p class="featured-caption">Kabukiza — The Premier Kabuki Theater in Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+           <p>
+            <br>
+            <h3><b>Origins and Early History</b></h3>
+            <br>
+          The Kabukiza Theatre was originally built in <b>1889 in the Kobikichō district of Tokyo</b>, spearheaded by journalist and theatre reformer <b>Fukuchi Gen’ichirō</b>.  Its exterior featured Western architectural influences, while the interior was built using traditional Japanese cypress wood. Naming the theatre "Kabukiza" signified innovation, breaking from the prior convention of naming theatres after creators or districts. The theatre quickly became a leading cultural venue, featuring performances by prominent actors such as <b>Ichikawa Danjūrō IX</b>, Kikugorō V, and Sadanji I.<br>
+            <br>
+
+            <h3><b>Reconstruction Phases</b></h3>
+            <br>
+
+          <b>Second Phase (1911–1921):</b> The theatre was rebuilt in a purely Japanese palatial style. By 1914, management was taken over by <b>Shochiku Corporation</b>, but in 1921, an electrical fire destroyed much of the building <br>
+          <br>
+          <b>Third Phase (1924–1945):</b> After delays caused by the <b>Great Kantō Earthquake</b> in 1923, the theatre reopened in 1925, blending Nara and Momoyama period architectural styles. This period marked a golden age with famed actors and refined performances. The building was destroyed in <b>Tokyo air raids</b> during World War II in 1945. <br>
+          <br>
+          <b>Fourth Phase (1950–2010):</b> Post-war reconstruction preserved the style of the third theatre while introducing modern facilities. Kabuki performances resumed, and the theatre regained its prominence as a cultural hub. It remained active until <b>April 2010</b>, when it was closed for major renovations.<br>
+          <br>
+          <b>Fifth Phase (2013–present):</b> The current theatre reopened in <b>April 2013</b>, retaining traditional features such as the tiled roof and ornate gables ("karaha-fu") while integrating earthquake-resistant construction, accessibility improvements, and environmentally friendly measures. Adjacent Kabukiza Tower complements the theatre and serves as a modern, multi-use facility.<br>
+            <br>
+
+            <h3><b>Cultural Significance</b></h3>
+            <br>
+
+          The Kabukiza Theatre is <b>dedicated exclusively to kabuki</b>, Japan’s classical form of drama integrating music, dance, and elaborate costumes . It continues to host performances performed by male actors, including <b>onnagata</b>, who specialize in female roles—a tradition established after early forms of Kabuki saw women perform the roles, which were later banned in the 17th century. Kabukiza remains a key site preserving centuries of theatrical tradition, while simultaneously adapting to contemporary standards and audience needs.<br>
+            <br>
+
+            <h3><b>Modern Day</b></h3>
+            <br>
+
+          Today, Kabukiza offers performances nearly every day and attracts tourists and locals alike. It provides single-act viewing options for newcomers, ensuring accessibility and engagement. The theatre also houses galleries, rooftop gardens, and souvenir areas, making it both a cultural and experiential destination in Tokyo’s Ginza district.<br>
+            <br>
+          The Kabukiza Theatre’s <b>history mirrors the evolution of modern Japanese drama</b>, surviving fires, earthquakes, and wartime destruction, yet continuously revitalizing the art of kabuki for over 130 years.
+            <br>
+          </p>
+          </div>
+          </div>
+        </div>
+
+          <div class="nezu-museum-history" style="display: none;">
+          <h1>Nezu Museum</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="46.jpg" alt="Nezu Museum" class="featured-image" />
+            <p class="featured-caption"> Nezu Museum — A Treasure Trove of Japanese and East Asian Art</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+            <h3><b>Early Life of Kaichirō Nezu and Formation of the Collection</b></h3>
+            <br>
+
+            Nezu Kaichirō (1860–1940), born in Yamanashi Prefecture, Japan, moved to Tokyo in 1896, pursuing a career that spanned business, politics, and education. As president of Tobu Railway in the early 1900s, he amassed a personal collection of Japanese and East Asian art, including paintings, calligraphy, ceramics, lacquerware, bronze objects, textiles, and ceremonial tea utensils. Nezu’s passion for the traditional Japanese tea ceremony further influenced his acquisitions, and he sought not only to collect but also to share his appreciation of art with the public. <br>
+            <br>
+
+            <h3><b>Establishment of the Museum</b></h3>
+            <br>
+
+            In 1906, Nezu acquired land in Aoyama, Tokyo, the current site of the museum, where he began displaying pieces at his residence. Upon his death in January 1940, his son Kaichirō Jr. established the Nezu Museum Foundation, and the first public exhibition was held in November 1941. The initial museum housed approximately 4,643 works, growing over time through purchases and donations to more than 7,400 items, including seven Japanese National Treasures and scores of Important Cultural Properties.<br>
+            <br>
+
+            <h3><b>Wartime Challenges and Recovery</b></h3>
+            <br>
+
+            During World War II, exhibitions were suspended and the collection evacuated to protect it from air raids. Nezu’s residence and garden were destroyed in 1945, but exhibitions resumed in 1946 at a temporary building with the collection safeguarded. Subsequent expansions and renovations included a new exhibition hall in 1954, further modernization in 1990, and leadership transitions within the Nezu family.<br>
+            <br>
+
+            <h3><b>Modern Renovation and Architectural Development</b></h3>
+            <br>
+
+            A major renovation occurred from 2006 to 2009, led by architect Kengo Kuma, who designed a modern museum building that harmonizes with the traditional Japanese garden on the site. The new facilities provide a spacious, well-lit environment for both permanent and rotating exhibitions and include amenities such as a museum café and shop.<br>
+            <br>
+
+            <h3><b>Collections and Cultural Significance</b></h3>
+            <br>
+            
+            The museum showcases a <b>diverse array of pre-modern Japanese and East Asian art</b>, including iconic byōbu folding screens like Irises by Ogata Kōrin, Japanese sword fittings, and rare Chinese bronzes such as the Double-Ram Zun. The Japanese garden complements the museum, landscaped with teahouses, ponds, and seasonal flowers, providing a serene cultural experience. The Nezu Museum continues to be a prominent center for art appreciation, education, and cultural preservation in Tokyo.<br>
+            <br>
+            In summary, the Nezu Museum’s history reflects <b>the vision of Nezu Kaichirō to combine art collection, cultural education, and public enjoyment</b>, enduring through wartime devastation, expanding its collection, and evolving architecturally to its modern form while maintaining a connection to traditional Japanese aesthetics. </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+         <div class="zojoji-temple-history" style="display: none;">
+          <h1>Zojoji Temple</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="47.jpg" alt="Zojoji Temple" class="featured-image" />
+            <p class="featured-caption"> Zojoji Temple — A Historic Buddhist Temple in Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Founding and Early History</b></h3>
+              <br>
+
+              Zojoji Temple was originally founded in 1393 during the Muromachi period by Yūyo Shōsō, the eighth patriarch of the Jōdo sect of Buddhism, as an orthodox nembutsu seminary for Jōdo-shū in eastern Japan. The temple traces its roots to Kōmyō-ji, established by Shūei, a disciple of Kūkai. Initially, it was located in the vicinity of present-day Kōjimachi in Chiyoda, Tokyo.<br>
+              <br>
+              During this period, Zojoji became a hub for religious education, accommodating thousands of priests and novices, and serving as a central institution for the practice and propagation of Jōdo-shū Buddhism.<br>
+              <br>
+
+              <h3><b>Association with the Tokugawa Shogunate</b></h3>
+              <br>
+
+              Zojoji’s prominence grew when Tokugawa Ieyasu, the founder of the Tokugawa shogunate, relocated the temple to its current location in 1598 shortly after entering Edo (now Tokyo) to establish his government. Ieyasu designated Zojoji as the official family temple of the Tokugawa clan, linking the temple’s fortunes to the shogunate. The funeral of Ieyasu in 1616 was held at Zojoji, and the temple became the resting place for six Tokugawa shoguns, along with wives and other members of the family.<br>
+              During the Edo period (1603–1868), the temple grounds expanded to over 82 hectares, including more than 120 buildings, 48 smaller attached temples, and facilities for around 3,000 priests and novices. Zojoji also functioned as an administrative center for religious studies and governance of Jōdo-shū activities.<br>
+              <br>
+
+              <h3><b>Architecture and Cultural Significance</b></h3>
+              <br>
+
+              Among the most renowned structures is the Sangedatsumon, built in 1622, which is the oldest surviving wooden building in Tokyo. This two-story gate symbolizes liberation from the three worldly afflictions: greed, anger, and ignorance, and it is designated as an Important Cultural Property.<br>
+              The main hall, or Daiden, was rebuilt in 1974 after being destroyed during World War II. The temple also houses the Treasures Gallery, established in 2015, which preserves a model of the original Taitoku-in Mausoleum and paintings by Kano Kazunobu.<br>
+              Zojoji played a strategic role in Japanese culture and religion, exemplifying Edo-period craftsmanship and serving as a center of education, worship, and public activities.<br>
+              <br>
+
+              <h3><b>Destruction and Reconstruction</b></h3>
+              <br>
+
+              The temple endured significant hardships, including the anti-Buddhist movement during the Meiji period (1868–1912) and extensive damage during the Tokyo air raids in World War II, which destroyed most of its buildings. Reconstruction efforts after the war restored the Daiden and other structures, and today, Zojoji continues to function as a main temple of the Jōdo sect and a central nembutsu seminary for priests and novices.<br>
+              <br>
+
+              <h3><b>Unique Features and Legacy</b></h3>
+              <br>
+              The grounds contain a Sentai Kosodate Jizo garden, dedicated to unborn children, reflecting spiritual and cultural practice.<br>
+              Zojoji continues to host cultural and religious events, maintaining a historical link from the Muromachi period through modern Tokyo.<br>
+              Its proximity to Tokyo Tower offers a striking contrast between historic architecture and modern urban development.<br>
+              <br>
+              Zojoji Temple remains a symbol of resilience, spiritual heritage, and the influence of the Tokugawa shogunate, making it a revered site for both religious followers and cultural visitors alike.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+        <div class="tokyo-tower-history" style="display: none;">
+          <h1>Tokyo Tower</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="51.jpg" alt="Tokyo Tower" class="featured-image" />
+            <p class="featured-caption"> Tokyo Tower — Iconic Landmark of Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Origin and Purpose</b></h3>
+              <br>
+
+            Tokyo Tower, officially called the Japan Radio Tower (Nippon Denpatō), was conceived in the 1950s to address the growing demand for <b>television and radio broadcasting</b> in the Tokyo area during Japan’s post-war economic boom. Instead of constructing multiple smaller towers, Japanese planners opted for a single tower tall enough to cover the <b>entire Kanto region</b>, allowing television signals to transmit across the sprawling city from one location. The initiative was also symbolic, representing <b>Japan’s rapid post-war reconstruction and modernization</b>.<br>
+              <br>
+
+              <h3><b>Design and Construction</b></h3>
+              <br>
+
+            The tower was <b>designed by architect Tachū Naitō</b>, inspired by the <b>Eiffel Tower in Paris</b> but adapted for Japan’s unique challenges and aesthetics. Standing <b>333 meters tall</b>, it surpassed the Eiffel Tower in height while using <b>60% less steel</b>, partly recycled from <b>American military tanks left after the Korean War</b>. Construction began in <b>June 1957</b>, requiring <b>220,000 craftsmen</b> over <b>18 months</b>, and the tower officially opened to the public on <b>December 23, 1958</b> at a cost of <b>¥2.8 billion ($8.4 million in 1958)</b>. Naitō designed the tower with sophisticated <b>earthquake-resistant features</b>, allowing it to withstand strong seismic activity and typhoons.<br>
+              <br>
+
+              <h3><b>Engineering and Features</b></h3>
+              <br>
+
+            Tokyo Tower’s <b>lattice structure</b> not only ensures structural flexibility during earthquakes but also facilitates efficient material use. The tower’s <b>orange and white color scheme</b> complies with aviation safety regulations and requires repainting every <b>five years</b>. It includes <b>two main observation decks</b>, the Main Deck at 150 meters and the Top Deck at 250 meters, both offering panoramic views of Tokyo. FootTown, a multi-story facility at the base, houses shops, restaurants, and entertainment spaces.<br>
+              <br>
+              
+              <h3><b>Cultural Significance</b></h3>
+              <br>
+
+            Originally a broadcast tower, Tokyo Tower quickly became a <b>cultural icon</b> and one of the defining images of Tokyo’s skyline. It has appeared <b>in films, anime, manga, and literature</b>, symbolizing <b>modern Japan and its resilience</b>. The tower also serves as a venue for <b>special illuminations and seasonal events</b>, reinforcing its role as both a historical landmark and a community hub.<br>
+              <br>
+
+              <h3><b>Transition and Modern Role</b></h3>
+              <br>
+              
+            While the <b>Tokyo Skytree</b>, completed in 2012, surpassed Tokyo Tower in height and broadcasting capability, <b>Tokyo Tower remains a major tourist attraction and radio broadcasting site</b>, hosting millions of visitors annually. Renovations, including the <b>2018 Top Deck modernization</b>, have enhanced visitor experience while preserving its historical character. The tower continues to stand as both a <b>technological achievement and a post-war symbol of hope</b>, bridging Japan’s past and present.<br>
+              <br>
+
+              <h3><b>Summary of Key Milestones</b></h3>
+              <br>
+
+            <b>1953:</b> NHK begins television broadcasting in Japan, highlighting the need for a large tower.<br>
+            <b>June 1957:</b> Construction begins.<br>
+            <b>October 14, 1958:</b> Tower topped out.<br>
+            <b>December 23, 1958:</b> Tokyo Tower opens to the public.<br>
+            <b>1961:</b> Antennas added for radio broadcasting.<br>
+            <b>1989:</b> Illuminations redesigned to enhance visual appeal.<br>
+            <b>2012:</b> Tokyo Skytree completion shifts primary broadcasting functions.<br>
+            <b>2018:</b> Top Deck renovated for modern amenities and interactive visitor experiences.<br>
+            Tokyo Tower remains a <b>timeless symbol of Japan’s ingenuity, resilience, and cultural identity</b>, combining historical significance, engineering excellence, and tourism appeal.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+        <div class="gyoen-national-garden-history" style="display: none;">
+          <h1>Gyoen National Garden</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="55.jpg" alt="Gyoen National Garden" class="featured-image" />
+            <p class="featured-caption"> Gyoen National Garden — A Historic Garden in Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Origins in the Edo Period</b></h3>
+              <br>
+
+            The garden's land was initially <b>granted in 1590 by shōgun Tokugawa Ieyasu</b> to Naito Kiyonari, a loyal vassal, for strategic and defensive purposes. The Naito family established a <b>daimyo residence</b> here, covering a large acreage extending from Yotsuya in the east to Yoyogi in the west, and including nearby lands of private owners allied to the family. The estate served as a feudal stronghold and residence throughout the Edo period (1603–1868), with the Naito family completing a formal garden on the grounds in <b>1772</b>.<br>
+
+              <h3><b>Meiji Period Agricultural Station and Botanical Garden</b></h3>
+              <br>
+            After the <b>Meiji Restoration (1868)</b>, the estate was repurposed to promote modern agriculture. In <b>1872</b>, it became the <b>Naito Shinjuku Experimental Station</b>, focusing on fruit cultivation, vegetables, sericulture, livestock farming, and Western agricultural techniques. In <b>1879</b>, the station officially came under the <b>Imperial Household Agency</b> as the <b>Shinjuku Imperial Botanical Garden</b>, serving both horticultural research and the Imperial Family. During this period, duck ponds, fish ponds, and even a zoo managed by the estate were incorporated, showcasing Japan’s interest in integrating Western botanical methods.<br>
+              <br>
+
+              <h3><b>Creation of Shinjuku Imperial Garden</b></h3>
+              <br>
+              In <b>1901</b>, garden head <b>Hayato Fukuba</b> commissioned <b>French landscape architect Henri Martinet</b> to redesign the botanical garden, blending <b>Japanese, French, and English landscape styles</b>. Construction took four years, and the <b>garden officially opened in May 1906</b>, with Emperor Meiji attending the ceremony, which also celebrated Japan’s victory in the Russo-Japanese War. This marked the creation of a formal imperial garden used for recreation, agricultural experimentation, and entertaining dignitaries. Notable features included a traditional Japanese garden, a formal French garden, an English landscape area, and a greenhouse for horticultural experimentation.<br>
+              <br>
+
+              <h3><b>Wartime Destruction and Postwar Restoration</b></h3>
+              <br>
+              During <b>World War II</b>, the garden suffered <b>severe damage from air raids in 1945</b>, with almost all buildings destroyed except for structures such as the Taiwan Pavilion. After the war, jurisdiction was transferred to the <b>Ministry of Health and Welfare</b>, and extensive reconstruction took place. On <b>21 May 1949</b>, Shinjuku Gyoen was reopened to the public as a national garden, transitioning from imperial exclusivity to a public, cultural, and recreational space.<br>
+              <br>
+
+              <h3><b>Modern Management and Significance</b></h3>
+              <br>
+
+              In <b>1971</b>, oversight was transferred to the <b>Environment Agency</b>, and in <b>2001</b>, it came under the <b>Ministry of the Environment</b>, where it remains today. The garden now spans <b>58.3 hectares</b>, featuring over <b>10,000–20,000 trees</b>, including approximately <b>1,500 cherry trees</b>, and is noted for its historical terraces, ponds, and horticultural collections. It hosts seasonal events like <b>hanami (cherry blossom viewing)</b> in spring and the <b>Chrysanthemum Exhibition</b> in autumn, reflecting both its cultural heritage and ongoing horticultural significance.<br>
+              <br>
+
+              Shinjuku Gyoen’s history <b>exemplifies the evolution of Japanese gardens from feudal estates to imperial and public botanical and recreational spaces</b>, blending traditional Japanese aesthetics with Western horticultural principles and serving as a symbol of Tokyo’s cultural and natural heritage.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+        
+        <div class="kabukicho-history" style="display: none;">
+          <h1>Kabukicho</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="63.jpg" alt="Kabukicho" class="featured-image" />
+            <p class="featured-caption"> Kabukicho — Tokyo's Entertainment District</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Early History</b></h3>
+              <br>
+
+            The area now known as Kabukichō was once called <b>Tsunohazu</b> and consisted mainly of swampland and a duck sanctuary during the Meiji period. When the Yodobashi Purification Plant was built in 1893, the ponds were filled, paving the way for urban development. In 1920, a girls’ school was constructed, and the surroundings gradually became a residential area. During the interwar period, foreign property owners from Taiwan and Korea established <b>tsurekomi yado</b>, the precursors to modern love hotels.<br>
+              <br>
+
+              <h3><b>Post-War Reconstruction and Naming</b></h3>
+              <br>
+
+              Kabukichō was <b>razed during a bombing raid in April 1945</b>. After the war, entrepreneur <b>Kihei Suzuki</b> and major landowner <b>Mohei Mineshima</b> planned to build a <b>Kiku-za kabuki theatre</b> to revitalize Shinjuku. Although the theater was never built due to financial issues, the area was renamed <b>Kabukichō</b> on April 1, 1948, a name that stuck because of the planned cultural aspiration. The district quickly attracted entertainment venues such as the <b>Shinjuku Koma Theatre, Toho Cinemas, Tokyu Milano-za</b>, and an ice skating rink, consolidating its reputation as an entertainment hub.<br>
+              <br>
+
+              <h3><b>Growth and Entertainment Boom</b></h3>
+              <br>
+
+              The period between <b>1955 and 1975</b> marked a time of prosperity for Kabukichō, with collaboration among major entertainment companies like Toho, Tokyu Recreation, HUMAX, and Toa Koko. Many Chinese merchants invested in the district, establishing bars, restaurants, and nightclubs, which significantly shaped its character. <b>Golden Gai</b>, a famous area of small bars, emerged during the 1950s and 60s, often doubling as eateries and brothels.<br>
+              <br>
+
+              <h3><b>Host Club Emergence and Nightlife Culture</b></h3>
+              <br>
+
+              In 1971, <b>Club Ai</b>, the first host club in Kabukichō, was established by Takeshi Aida, pioneering the host club industry. The 1960s–70s also witnessed the rise of yakuza influence, which controlled parts of nightlife and adult entertainment. Over time, law enforcement efforts and citizen patrols have reduced organized crime influence, improving safety while retaining Kabukichō’s nightlife vibrancy.<br>
+              <br>
+
+              <h3><b>Modern Developments</b></h3>
+              <br>
+
+              Kabukichō today spans approximately <b>36 hectares</b> and hosts thousands of establishments: bars, nightclubs, hostess clubs, love hotels, and casinos. The area has navigated challenges such as the <b>bottakuri scams</b> targeting tourists and regulatory crackdowns on adult businesses, while adapting new attractions like the <b>Godzilla head atop the Hotel Gracery Shinjuku</b> and upscale multiplex cinemas. The evolution of host clubs continued in the 2000s, including reforms and innovations creating the <b>Neo-Host</b> culture and adapting to global events like the COVID-19 pandemic.<br>
+              <br>
+
+              <h3><b>Cultural Impact</b></h3>
+              <br>
+
+              Kabukichō combines <b>historical remnants, post-war urban development, and modern entertainment</b>, serving as a prominent expression of Tokyo's nightlife culture. It remains a key cultural and tourist destination, offering experiences ranging from performance arts to culinary exploration, while reflecting the complex interplay of history, commerce, and social transformation in Japan.<br>
+              <br>
+
+              In summary, <b>Kabukichō transformed from a swamp to a major entertainment center in post-war Tokyo</b>, shaped by entrepreneurial vision, international investment, and the growth of Japan’s nightlife industry, resulting in its current identity as a globally recognized red-light and entertainment district.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+        <div class="golden-gai-history" style="display: none;">
+          <h1>Golden Gai</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="73.jpg" alt="Golden Gai" class="featured-image" />
+            <p class="featured-caption"> Golden Gai — Tokyo's Iconic Bar District</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Origins and Post-War Development</b></h3>
+              <br>
+
+              Shinjuku Golden Gai began in the chaotic aftermath of World War II, initially forming as a black market near the east exit of Shinjuku Station. Residents and merchants traded essential goods in the war-torn city, catering to shortages and contraband needs. By 1949, the Occupation Forces shut down the market, prompting its relocation a short distance away to the area now known as Golden Gai, specifically Sanko-cho in Shinjuku Ward. The district consists of six narrow alleys packed with over 200 tiny bars and eateries.<br>
+              <br>
+
+              <h3><b>Transformation into a Nightlife District</b></h3>
+              <br>
+              Before the Anti-Prostitution Law of 1958, Golden Gai housed bars and cafes that often hosted illegal prostitution. Once the law took effect, the area reinvented itself as a dedicated drinking district. During the 1960s and 1970s, the neighborhood became a magnet for <b>writers, journalists, actors, and artists</b>, creating a vibrant artistic subculture known as bunkajin no machi (“district of cultured people”). Literary pubs, gay bars, and themed establishments flourished, nurturing Tokyo’s intellectual and creative scene.<br>
+              <br>
+
+              <h3><b>Challenges and Preservation</b></h3>
+              <br>
+
+              The 1980s economic bubble in Japan brought pressures from real estate developers and organized crime, with developers attempting to purchase properties through coercion and, at times, arson. Bar owners united via the <b>Shinjuku Hanazono Golden Gai Preservation Association</b>, taking turns guarding the district at night to protect their establishments. Despite temporary decline and closures, Golden Gai survived and underwent a revival in the 1990s and 2000s driven by young bar owners, maintaining its historical alleys and artistic allure.<br>
+              <br>
+
+              <h3><b>Cultural Significance and Global Recognition</b></h3>
+              <br>
+
+              Golden Gai preserves much of its traditional <b>Showa-era architecture</b>, featuring narrow two-story wooden buildings where bars can be as small as 10–15 m². It became a landmark for Japanese and international cultural figures, with artists, writers, and directors historically frequenting the bars. Today, it is recognized worldwide for its unique ambiance and intimacy, often highlighted in guides and rankings, such as the <b>Michelin Green Guide</b>. Events like the Cherry Blossom and Summer Festivals celebrate the community and its heritage, reinforcing Golden Gai’s status as a living cultural hub.<br>
+              <br>
+
+              <h3><b>Modern Day</b></h3>
+              <br>
+              Currently, the district is overseen by the <b>Shinjuku Golden Gai Shopping District Promotion Association</b> and the <b>Shinjuku Sankō Shopping District Promotion Association</b>, ensuring the alleyways remain preserved and that photography or filming requires permission. Golden Gai attracts locals, artists, and tourists alike, offering a rare glimpse into old Tokyo and the city’s post-war cultural evolution.<br>
+              <br>
+              In summary, Shinjuku Golden Gai is not just a nightlife district; it is a <b>symbol of Tokyo’s artistic resilience and post-war history</b>, maintaining its narrow alleys, cultural identity, and small bars where creativity and intellectual discourse continue to thrive.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+        <div class="shibuya-crossing-history" style="display: none;">
+          <h1>Shibuya Crossing</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="74.jpg" alt="Shibuya Crossing" class="featured-image" />
+            <p class="featured-caption"> Shibuya Crossing — The Iconic Intersection in Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Origins and Development</b></h3>
+              <br>
+
+              Shibuya Crossing is located in front of Shibuya Station, which opened in 1885. Initially, Shibuya was a quiet suburban area, but with the rapid modernization of Tokyo during the Taisho and Showa periods, it transformed into a bustling commercial and entertainment hub. The crossing as we know it began to take shape in the 1930s, particularly with the opening of the Tokyu Toyoko Line in 1932, which increased foot traffic significantly. By the 1970s, the intersection had become a natural meeting point for the growing number of pedestrians, leading to the establishment of the pedestrian scramble design that allows people to cross from all directions when the traffic lights turn red.<br>
+              <br>
+
+              <h3><b>Cultural Significance</b></h3>
+              <br>
+
+              Shibuya Crossing is often referred to as "the busiest pedestrian crossing in the world," with estimates of up to 3,000 people crossing simultaneously during peak times. This organized chaos has made it a popular subject in films, advertisements, and social media, symbolizing the energy and dynamism of Tokyo. The crossing has been featured in various movies, including "Lost in Translation" and "The Fast and the Furious: Tokyo Drift," further cementing its status as a global icon.<br>
+              <br>
+
+              <h3><b>The Hachikō Connection</b></h3>
+              <br>
+
+              Adjacent to the crossing is the famous Hachikō statue, which commemorates the loyal dog who waited for his owner at Shibuya Station every day for nearly ten years after the owner's death. This story of loyalty has become intertwined with the identity of Shibuya Crossing, making it a popular meeting point for locals and tourists alike.<br>
+              <br>
+
+              <h3><b>Modern-Day Shibuya Crossing</b></h3>
+              <br>
+
+              Today, Shibuya Crossing is not just a transportation hub but also a cultural landmark that attracts millions of visitors each year. It has become a focal point for events, celebrations, and even public ordinances, such as the ban on public alcohol consumption during Halloween and New Year's Eve to manage the large crowds that gather in the area.<br>
+              <br>
+              In summary, Shibuya Crossing's history reflects the broader changes in Tokyo's urban landscape, from its origins as a quiet intersection to its current status as a symbol of modern Japan and a must-visit destination for tourists.<br>
+            </p>
+          </div>
+          </div>
+        </div>
+
+        <div class="hatchiko-statue-history" style="display: none;">
+          <h1>Hatchiko Statue</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="78.jpg" alt="Hatchiko Statue" class="featured-image" />
+            <p class="featured-caption"> Hatchiko Statue — A Symbol of Loyalty in Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Origins of the Statue and Hachikō’s Story</b></h3>
+              <br>
+
+              Hachikō was born on November 10, 1923, in Ōdate City, Akita Prefecture, and was adopted in 1924 by Professor Hidesaburō Ueno of the University of Tokyo, living in Shibuya, Tokyo. Every evening, Hachikō waited faithfully at Shibuya Station for Ueno’s return from work. When Ueno died suddenly in May 1925, Hachikō continued to wait at the station daily for nearly ten years until his own death in 1935, capturing the hearts of locals and eventually the entire nation for his remarkable loyalty.<br>
+              <br>
+
+              <h3><b>First Statue (1934)</b></h3>
+              <br>
+
+              To honor Hachikō’s devotion while he was still alive, local citizens and supporters commissioned a <b>bronze statue</b>, sculpted by Teru Andō, and installed it at Shibuya Station in April 1934. Hachikō himself attended the unveiling ceremony, symbolically witnessing his recognition as a living icon of loyalty. The statue quickly became a central gathering point, both paying tribute to Hachikō and serving as a landmark for the community.<br>
+              <br>
+
+              <h3><b>World War II and Reconstruction</b></h3>
+              <br>
+
+              During <b>World War II</b>, the original bronze statue was recycled as part of the war effort, leaving only memories of the beloved icon. After the war, the <b>Society for Recreating the Hachikō Statue</b> commissioned Takeshi Andō, son of the original sculptor, to create a new statue. This <b>second statue was unveiled in August 1948</b> at the original Shibuya Station location, where it stands to this day as a life-sized bronze figure depicting Hachikō sitting attentively, eternally waiting for his master.<br>
+              <br>
+
+              <h3><b>Cultural Legacy</b></h3>
+              <br>
+
+              The statue has since become more than a landmark; it embodies <b>values of loyalty, devotion, and the bond between humans and animals</b>. The station exit nearby was aptly named <b>Hachikō-guchi</b>, and the statue continues to be a popular meeting spot, frequented by locals and tourists alike. Hachikō’s story has been immortalized in films, books, and school textbooks, including the Japanese film Hachiko Monogatari (1987) and the Hollywood adaptation Hachi: A Dog’s Tale (2009), spreading his legacy globally.<br>
+              <br>
+              Additional statues of Hachikō have been erected elsewhere, including <b>Ōdate Station</b>n (Hachikō’s hometown) in 2004 and at <b>Tokyo University</b> in 2015, commemorating different aspects of his life and bond with Professor Ueno. His stuffed remains are preserved at the National Museum of Nature and Science in Ueno, Tokyo, further honoring his legacy.<br>
+              <br>
+
+              <h3><b>Summary</b></h3>
+              <br>
+
+              <b>First statue:</b> 1934, sculpted by Teru Andō, Hachikō present at unveiling.<br>
+              <b>WWII destruction:</b> Original bronze melted for war effort.<br>
+              <b>Second statue:</b> 1948, sculpted by Takeshi Andō, still standing today outside Shibuya Station.<br>
+              <b>Significance:</b> Symbol of loyalty, a cultural icon in Japan, internationally recognized.<br>
+              <b>Legacy:</b> Inspired films, multiple statues, educational inclusion, and public admiration worldwide.<br>
+              <br>
+
+              The Hachikō statue remains a powerful emblem of fidelity and has cemented its place as an enduring cultural and historical symbol, continuing to inspire visitors and locals alike in Tokyo.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+        <div class="meiji-shrine-history" style="display: none;">
+          <h1>Meiji Shrine</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="83.jpg" alt="Meiji Shrine" class="featured-image" />
+            <p class="featured-caption"> Meiji Shrine — A Historic Shinto Shrine in Tokyo</p>
+          </div>
+
+          <div class="featured-text">
+            <p>
+              <br>
+              <h3><b>Origins and Construction</b></h3>
+              <br>
+
+              Meiji Shrine (明治神宮, Meiji Jingū) is located in Shibuya, Tokyo, and is dedicated to the deified spirits of Emperor Meiji (1852-1912) and his wife, Empress Shōken. The shrine was built to commemorate their contributions to Japan's transformation into a modern nation during the Meiji Restoration. Following Emperor Meiji's death in 1912, the Japanese Diet passed a resolution to construct the shrine, and it was formally dedicated on November 3, 1920.<br>
+              The construction of Meiji Shrine was a national project that mobilized youth groups and civic associations from across Japan, who contributed labor and materials. The shrine was built in the traditional nagare-zukuri style, primarily using Japanese cypress and copper. The main timbers were sourced from various regions, including Kiso in Nagano and Alishan in Taiwan, which was then a Japanese territory.<br>
+              <br>
+
+              <h3><b>Architectural Feature</b></h3>s
+              <br>
+
+              The shrine is set within a lush forest known as "Meiji no Mori," which consists of over 100,000 trees donated from various parts of Japan. This forest creates a tranquil oasis in the heart of Tokyo, providing a stark contrast to the bustling city surrounding it. Visitors enter the shrine through a massive torii gate, marking the transition from the urban environment to the sacred grounds.<br>
+              <br>
+
+              <h3><b>Destruction and Reconstruction</b></h3>
+              <br>
+
+              During World War II, the original structure of Meiji Shrine was destroyed in air raids. However, thanks to public fundraising efforts, the shrine was rebuilt and completed in 1958. The current shrine retains the architectural style of the original, serving as a symbol of resilience and cultural heritage for Japan. <br>
+              <br>
+
+              <h3><b>Cultural Significance</b></h3>
+              <br>
+
+              Meiji Shrine is not only a place of worship but also a significant cultural site in Japan. It hosts Japan's largest New Year’s prayer gathering, attracting millions of visitors annually. The shrine is also a popular venue for traditional Shinto weddings, making it a vital part of Japan's cultural landscape. <br>
+              <br>
+              In summary, Meiji Shrine stands as a powerful testament to Japan's modernization and cultural identity, reflecting the legacy of Emperor Meiji and Empress Shōken while providing a serene retreat for visitors amidst the urban sprawl of Tokyo.<br>
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+
+
+            <!-- Add similar blocks for each location in Tokyo -->
+
+        <!-- Kyoto History Content -->
+        <div class="yasaka-shrine-history" style="display: none;">
+          <h1>Yasaka Shrine</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="87.jpg" alt="Yasaka Shrine" class="featured-image" />
+            <p class="featured-caption"> Yasaka Shrine — A Historic Shinto Shrine in Kyoto</p>
+          </div>
+
+          <div class = "featured-text">
+            <p>
+              <br>
+              <h3><b>Founding and Early History</b></h3>
+              <br>
+
+              Yasaka Shrine, originally called <b>Gion Shrine</b>, dates back to 656 AD during the Asuka Era, the second year of Empress Saimei's reign. According to records, the spirit of <b>Susanoo-no-Mikoto</b>, a Shinto god of storms and seas, was brought to the area by emissaries from Korea, establishing the sacred site. Initially, the shrine served as a spiritual center to protect Kyoto from epidemics and disasters. During the Jogan era (876), the shrine's importance was reinforced with the building of a temple and enshrinement of Susanoo-no-Mikoto.<br>
+              <br>
+
+              <h3><b>Deities Enshrined</b></h3>
+              <br>
+              
+              The main deity at Yasaka Shrine is <b>Susanoo-no-Mikoto</b>, alongside his consort <b>Kushinadahime</b> and the eight divine offspring known as <b>Yahashira no Mikogami</b>. These deities play a pivotal role in Shinto belief, symbolizing protection from calamities and blessings for health, prosperity, and love.<br>
+              <br>
+
+              <h3><b>Imperial Patronage and Cultural Significance</b></h3>
+              <br>
+
+              During the early Heian period, the shrine received imperial recognition and became an object of <b>Imperial patronage</b>. Key historical documents, such as <i>Engishiki Jinmyocho</i>, mention Yasaka Shrine in relation to important state rituals. From 1871 to 1946, it was officially designated as a <b>Kanpei-taisha</b>, placing it among the highest-ranked shrines supported by the government.<br>
+              <br>
+
+              <h3><b>Gion Matsuri Festival</b></h3>
+              <br>
+
+              One of Yasaka Shrine’s most notable contributions to Japanese culture is the <b>Gion Matsuri</b>, which originated as a ritual in 869 to ward off a nationwide epidemic. Sixty-six pikes representing regions of Japan were used in a ceremony known as <b>Goryo-e</b> to pacify vengeful spirits. Over time, this ritual evolved into the annual festival, featuring <b>yamaboko floats</b> and <b>mikoshi</b> (portable shrines), celebrated every July in Kyoto to purify streets and protect the city from harm. The festival has been recognized for its cultural and historical significance and continues to attract visitors worldwide.<br>
+              <br>
+
+              <h3><b>Architectural Features</b></h3>
+              <br>
+
+              Yasaka Shrine exhibits traditional Shinto architecture, particularly <b>Gion-zukuri style</b>, which covers both the inner sanctuary (honden) and the offering hall (haiden) under a single roof. Notable structures include the Nishiromon and Minami-romon gates, a dance stage lit with numerous lanterns, and the main hall built from cypress bark wood. Several parts of the shrine are designated as <b>Important Cultural Properties</b>.<br>
+              <br>
+
+              <h3><b>Modern History</b></h3>
+              <br>
+
+              During the Meiji Restoration, the shrine’s official name changed from Gion Shrine to Yasaka Shrine, and its enshrined deity was formally recognized as Susanoo-no-Mikoto. The Gion Matsuri survived challenges during World War II and was later registered as a UNESCO Intangible Cultural Heritage. Today, the shrine remains a major spiritual and cultural hub, hosting festivals year-round, including New Year rituals, cherry blossom events, and ceremonies for beauty, love, and health.<br>
+              <br>
+              Yasaka Shrine stands as a symbol of Kyoto’s religious and cultural heritage, blending ancient spiritual traditions with vibrant festivals that connect history to modern daily life.<br>
+
+
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+        <!-- Add similar blocks for each location in Kyoto -->
+
+        <div class="kenninji-temple-history" style="display: none;">
+          <h1>Kenninji Temple</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="91.jpg" alt="Kenninji Temple" class="featured-image" />
+            <p class="featured-caption"> Kenninji Temple — A Historic Zen Buddhist Temple in Kyoto</p>
+          </div>
+
+          <div class = "featured-text">
+            <p>
+              <br>
+              <h3><b>Founding and Early Years</b></h3>
+              <br>
+
+              Kenninji Temple was founded in 1202 under the patronage of <b>Minamoto no Yoriie</b>, the second shogun of the Kamakura shogunate, with <b>Myoan Eisai</b>, a Buddhist monk returning from China, as the founding abbot. Eisai had studied <b>Zen Buddhism in the Song Dynasty</b> and introduced both the Rinzai Zen school and tea cultivation to Japan. The temple was initially intended as a center for the study of <b>three Buddhist traditions:</b> Zen, Tendai, and Shingon Esoteric Buddhism, reflecting Eisai's strategy to establish Zen in Kyoto while maintaining broad acceptance.<br>
+              <br>
+
+              <h3><b>Transition to Pure Zen</b></h3>
+              <br>
+              
+              Kenninji became a purely <b>Zen institution</b> under the eleventh abbot, <b>Rankei Dōryu (Lanxi Daolong)</b>, in the 13th century, marking its full transition to specialized Zen training. It also emerged as a training ground for prominent monks, including <b>Dōgen</b>, who later founded the Sōtō sect of Zen Buddhism. The temple's status helped establish Kyoto as a <b>center of Zen culture</b>, forming part of the prestigious network of the <b>Kyoto Gozan (Five Great Zen Temples)</b> during the Muromachi period.<br>
+              <br>
+
+              <h3><b>Destruction and Reconstruction</b></h3>
+              <br>
+
+              Over the centuries, Kenninji endured <b>fires, civil wars, and natural disasters</b>, including destruction during the <b>Onin War (1467–1477)</b> and subsequent fires in the Tenshō era. Many buildings were rebuilt, notably under the patronage of <b>Ankokuji Ekei</b> and later with support from the <b>Tokugawa shogunate</b>. Major renovations and reconstructions continued in the Edo, Meiji, Taisho, and Showa periods. Today, structures such as the <b>Hōjō (Abbot’s Quarters), Hatto (Lecture Hall), and Chokushimon (Imperial Messenger Gate)</b> date from these restorations.<br>
+              <br>
+
+              <h3><b>Cultural and Religious Significance</b></h3>
+              <br>
+
+              Kenninji has played a key role in developing <b>Zen Buddhism and Japanese cultural practices</b>. Eisai introduced tea seeds and fostered the <b>Japanese tea ceremony</b>, influencing both spiritual life and daily culture. The temple also preserves <b>National Treasure-class artworks</b>, including Tawaraya Sōtatsu’s <b>“Wind and Thunder Gods” screen</b> and paintings by Kaihō Yūshō. In 2002, to commemorate its <b>800th anniversary</b>, a monumental <b>Twin Dragon ceiling painting</b> by Koizumi Junsaku was installed in the Lecture Hall, symbolizing the rain of Buddhist teachings.<br>
+              <br>
+
+              <h3><b>Zen Gardens and Architecture</b></h3>
+              <br>
+
+              Kenninji’s architectural layout follows <b>Chinese Zen principles</b>, aligned north-south with key buildings such as the Chokushimon Gate, Sanmon Gate, Hojo, and Hatto Hall. The temple features <b>three gardens</b> with distinct Zen-inspired designs: <b>Daio-en</b> (a dry landscape garden), <b>Choon-en</b> (a contemplative courtyard), and ○△□-<b>no-Niwa</b> (modern geometric garden inspired by Sengai Gibon) that encourage meditation and reflection.<br>
+              <br>
+
+              <h3><b>Legacy</b></h3>
+              <br>
+
+              Today, Kenninji Temple remains the <b>head temple of the Kenninji branch of Rinzai Zen</b>, encompassing numerous sub-temples and continuing as a hub for <b>Zen practice, meditation, and art appreciation</b>. It is a living testament to the integration of <b>religion, art, and meditation</b>, drawing visitors worldwide to experience its historical, spiritual, and aesthetic heritage.<br>
+              <br>
+              In summary, Kenninji Temple's over 800-year history illustrates resilience and adaptability, blending Zen teaching, cultural innovation, and artistic excellence while preserving its role as a cornerstone of Japanese Buddhist heritage.<br>
+
+            </p>
+            <br>
+          </div>
+          </div>
+        </div>
+            
+      <div class="kiyumizudera-temple-history" style="display: none;">
+          <h1>Kiyumizudera Temple</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="94.jpg" alt="Kiyumizudera Temple" class="featured-image" />
+            <p class="featured-caption"> Kiyumizudera Temple — A Historic Buddhist Temple in Kyoto</p>
+          </div>
+
+          <div class = "featured-text">
+            <p>
+              <br>
+              <h3><b>Founding and Early Development</b></h3>
+              <br>
+
+              Kiyomizu-dera, also known as the "Temple of the Pure Water Spring," is situated on Mount Otowa in eastern Kyoto. The temple was founded in 778 CE by <b>Enchin Shonin</b>, a monk of the Kita-Hosso sect of Buddhism, following a vision that guided him to the Otowa Spring, whose waters are still considered sacred today. According to legend, Enchin met a holy figure, Gyōei Koji, who entrusted the sacred teachings of <b>Kannon, the Goddess of Mercy</b>, to him, inspiring the establishment of the temple.<br>
+              <br>
+
+              In 798 CE, the shogun <b>Sakanoue no Tamuramaro</b> expanded the site by donating his residence as the main hall (Hondō) to house the sacred Kannon statue. Tamuramaro became a key patron, contributing to the temple’s early development and ensuring its prominence in both religious and political circles. Emperor Saga officially recognized the temple in 810, conferring it the name "Kita Kannon-ji" and cementing its status as an important spiritual site.<br>
+              <br>
+
+              <h3><b>Architectural Significance and Rebuildings</b></h3>
+              <br>
+
+              The temple’s <b>Hondō</b> is famed for its wooden stage extending 13 meters over the hillside, constructed without nails using sophisticated joinery techniques. This stage, supported by 139 massive pillars, offers panoramic views of Kyoto and was historically used for religious performances and ceremonies. A notable Edo-period practice involved devotees jumping from the stage, believing survival would grant their wishes—a tradition that ended in 1872.<br>
+              <br>
+              Kiyomizu-dera has faced multiple fires and reconstructions: significant fires occurred in 1165, 1469, and 1629. The main hall in its current form was rebuilt in 1633 under Shogun Tokugawa Iemitsu, who also oversaw the addition of the Koyasu Pagoda, celebrated for its Momoyama-era architecture and association with safe childbirth.<br>
+              <br>
+              Other notable structures include the Niomon Gate (15th century), Saimon Gate, Jishu Shrine (dedicated to matchmaking), Zuigūdo Hall symbolizing spiritual rebirth, and multiple smaller halls, all contributing to the temple’s rich architectural and spiritual heritage.<br>
+              <br>
+
+              <h3><b>Cultural and Religious Importance</b></h3>
+              <br>
+
+              Kiyomizu-dera is deeply tied to Japanese religious and cultural life. It served as a center for Kannon worship and housed relics and statues considered National Treasures of Japan. The site inspired artistic and literary works from the Heian period onwards and remains a pilgrimage site on the Saigoku Kannon route.<br>
+              <br>
+              The temple has also undergone historical changes in sect affiliation, ultimately forming <b>the Kita-Hosso sect</b> in 1965 under Ōnishi Ryokei, who is credited with revitalizing Kiyomizu-dera in the modern era.<br>
+              <br>
+
+              <h3><b>Recognition and Modern Status</b></h3>
+              <br>
+
+              Today, Kiyomizu-dera is a <b>UNESCO World Heritage Site</b>, part of the Historic Monuments of Ancient Kyoto, and attracts millions of visitors annually. Its enduring appeal lies in its spiritual significance, architectural ingenuity, and striking natural surroundings, including the sacred <b>Otowa Waterfall</b>, which continues to draw pilgrims seeking blessings for longevity, academic success, and love.<br>
+              <br>
+              In summary, Kiyomizu-dera’s history spans over 1,200 years, reflecting <b>Japan’s religious evolution, artistic trends, and architectural mastery</b>, while maintaining its role as a beacon of cultural and spiritual heritage.<br>
+
+
+            <br>
+            </p>
+          </div>
+          </div>
+        </div>
+
+         <div class="yasaka-pagoda-history" style="display: none;">
+          <h1>Yasaka Pagoda</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="98.jpg" alt="Yasaka Pagoda" class="featured-image" />
+            <p class="featured-caption"> Yasaka Pagoda — A Historic Pagoda in Kyoto</p>
+          </div>
+
+          <div class = "featured-text">
+            <p>
+              <br>
+              <h3><b>Founding and Early History</b></h3>
+              <br>
+
+              The Yasaka Pagoda, also known as Hōkan-ji Temple, was originally established during the <b>Asuka period</b>. Sources disagree slightly on the exact founding date, with some indicating 589 CE under <b>Prince Shōtoku</b>, while others suggest 592 CE or the sixth year of the Tenmu period (678 CE) as possibilities. The pagoda emerged as a guardian temple with religious significance in promoting <b>Buddhism</b> in the region. It was part of a larger 6th-century Buddhist temple complex known as Hōkan-ji, and today it remains the last standing structure of that original temple.<br>
+              <br>
+
+              <h3><b>Reconstructions and Historical Events</b></h3>
+              <br>
+
+              Throughout its history, Yasaka Pagoda suffered <b>destruction due to fires and disputes</b>. In <b>May 1179</b>, the pagoda was burned during conflicts between the Shinto <b>Gion Shrine</b> and the nearby Buddhist <b>Kiyomizu-dera Temple</b>. It was subsequently rebuilt in 1191 with funding from the noble Minamoto no Yoritomo. Additional reconstructions occurred after later incidents, with the current structure completed in <b>1440</b>, which has remained standing for nearly six centuries.<br>
+              <br>
+              In <b>1240</b>, the head priest of the nearby <b>Kennin-ji Temple</b> affiliated the pagoda with <b>Zen Buddhism</b>, establishing the religious designation that continues to the present day. These reconstructions preserved the traditional architectural style while integrating earthquake-resistant features, such as a central wooden pillar allowing the structure to sway during seismic activity.<br>
+              <br>
+
+              <h3><b>Architectural and Cultural Significance</b></h3>
+              <br>
+
+              The pagoda stands approximately <b>46 meters tall</b> and is characterized by its five stories and graceful sloping roofs on each tier. Its design reflects both <b>aesthetic elegance and structural ingenuity</b>, making it a prominent landmark in Kyoto’s Higashiyama district. The pagoda is considered an Important Cultural Property of Japan, blending seamlessly into the traditional streetscape and inspiring both artists and photographers over the centuries.<br>
+              <br>
+
+              <h3><b>Legends and Myths</b></h3>
+              <br>
+
+              Local legends add cultural depth to the Yasaka Pagoda: it is said to house Buddha’s ashes beneath its central pillar, is protected by guardian spirits, and features phenomena such as the “echoing dragon” for visitors clapping near a specific pillar. Its association with Prince Shōtoku enhances its status as a sacred, historically revered site.<br>
+              <br>
+
+              <h3><b>Modern Day Importance</b></h3>
+              <br>
+
+              Today, Yasaka Pagoda remains a <b>popular tourist destination</b>, admired both for its historical legacy and its picturesque appearance near <b>Kiyomizu-dera</b>, Ninenzaka, and surrounding traditional streets. It stands as an enduring testament to Kyoto’s rich <b>religious, cultural, and architectural heritage</b>.<br>
+              <br>
+            </p>
+          </div>
+          </div>
+          </div>
+
+          <div class="jakkoin-temple-history" style="display: none;">
+          <h1>Jakkoin Temple</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="102.jpg" alt="Jakkoin Temple" class="featured-image" />
+            <p class="featured-caption"> Jakkoin Temple — A Historic Buddhist Temple in Kyoto</p>
+            </div>
+
+            <div class = "featured-text">
+            <p>
+              <br>
+              <h3><b>Founding and Early History</b></h3>
+              <br>
+
+              Jakkoin Temple, also known as Gyokusen-ji Temple, was established in 594 by <b>Prince Shōtoku </b> in memory of his father, <b>Emperor Yōmei</b>, during the Asuka to early Nara period. The temple’s first abbess is said to have been <b>Tamateru-hime (Ezen-ni)</b>, Prince Shōtoku's wet nurse and one of the first Buddhist nuns in Japan. Originally, it was both a site of worship and a place for nuns from noble lineages to devote themselves to prayer and study.<br>
+              <br>
+
+              <h3><b>Association with the Taira Clan and Empress Dowager Kenreimon-in</b></h3>
+              <br>
+
+              Jakkoin is renowned for its connection to <b>Empress Dowager Kenreimon-in (Taira no Tokuko, 1155–1213)</b>, daughter of Taira no Kiyomori. She was the wife of <b>Emperor Takakura</b> and mother to <b>Emperor Antoku</b>. Following the Taira clan's naval defeat at the <b>Battle of Dan-no-Ura in 1185</b>, where her family perished and her mother drowned holding the infant emperor, Kenreimon-in survived and later became a Buddhist nun. She entered Jakkoin in 1186, living in <b>seclusion at the nunnery</b>, dedicating her life to praying for the souls of her deceased family members. Her remains were interred on the temple grounds, and she is still commemorated there.<br>
+              <br>
+
+              <h3><b>Temple Structure and Cultural Events</b></h3>
+              <br>
+
+              The temple is historically a <b>Tendai sect nunnery</b>, featuring a main hall containing a statue of Jizō, the guardian of children, travelers, and women. The grounds also included notable elements such as the <b>Hime Komatsu pine</b>, a thousand-year-old tree mentioned in The Tale of the Heike, which was associated with Kenreimon-in’s poignant farewell to her adopted father, Emperor Go-Shirakawa. Jakkoin also houses gardens, stone lanterns, and artistic relics, reflecting a blend of natural beauty and cultural heritage.<br>
+              <br>
+
+              <h3><b>Destruction and Rebuilding</b></h3>
+              <br>
+
+              Tragically, the <b>main hall</b> and many of its ancient treasures were destroyed by arson in 2000, including the original Rokumantai Jizō statue and the Hime Komatsu pine. The hall was <b>rebuilt in 2005</b>, with replicas of the statues and restoration of the temple’s artistic and religious artifacts. The <b>Treasure Hall (Hochisho-den)</b> was opened in 2006 to house and exhibit these restored items.<br>
+              <br>
+
+              <h3><b>Religious and Cultural Significance</b></h3>
+              <br>
+
+              Through its long history, Jakkoin has served as a <b>nunnery, a site of memory and mourning</b>, and a symbol of resilience in Japanese Buddhist culture. Its association with the <b>Tendai and formerly Pure Land sects</b>, the story of Empress Dowager Kenreimon-in, and its scenic location in Ohara’s mountains make it not only a religious site but also a cultural and historical landmark. Visitors can also experience the temple’s tranquil gardens, autumn foliage, and spiritual ambiance, which have been preserved through careful restoration and cultural stewardship.<br>
+              <br>
+              In essence, Jakkoin Temple is a <b>historic and spiritual landmark</b> that embodies ancient Buddhist practice, imperial history, and resilience through centuries of change and rebuilding. It continues to attract visitors interested in Japanese history, culture, and religion.<br>
+
+              <br>
+            </p>
+            </div>
+          </div>
+          </div>
+
+          <div class="otonashi-waterfalls-history" style="display: none;">
+          <h1>Otonashi Waterfalls</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="105.jpg" alt="Otonashi Waterfalls" class="featured-image" />
+            <p class="featured-caption"> Otonashi Waterfalls — A Scenic Waterfall in Kyoto
+            </div>
+
+            <div class = "featured-text">
+            <p>
+              <br>
+              <h3><b>Otonashi Falls near Raigo-in Temple</b></h3>
+              <br>
+
+              Otonashi Falls is located in a forested area a short distance from <b>Raigo-in Temple</b>. According to local legend, the Buddhist priest <b>Ennin (794–864), also known posthumously as Jikaku Daishi</b>, chanted shomyo (Buddhist devotional chant) at this waterfall, but initially, his voice could not be heard over the rushing water. Eventually, however, his chanting and the waterfall sound formed a harmonious effect, causing the water to fall “soundless,” giving the waterfall its name, <b>Otonashi</b>, meaning “soundless” . Ennin spent nine years in China from 838, studying religious practices, and upon returning to Japan, he built Raigo-in as a training hall for chanting, making both the temple and waterfall a site of spiritual and historical significance. The surrounding forest remains a haven for wildlife and seasonal beauty, enhancing the area’s cultural value.<br>
+              <br>
+
+              <h3><b>Otonashi Waterfall along the Otonashi River in Ōji, Tokyo</b></h3>
+              <br>
+
+              In a different context, the <b>Otonashi River</b> in the area surrounding Ōji Inari Shrine, a short stretch of the Shakujii River, was also associated with a waterfall known as the <b>“Great Waterfall.”</b> During the Edo period (1603–1868), this small dam and cascade were celebrated as a scenic spot popular among residents for enjoying nature. The waterfall gained historical notoriety through its depiction in <b>Hiroshige's ukiyo-e series, One Hundred Famous Views of Edo (1856–1861)</b>, where it is captured alongside flowering cherry trees and local recreational activity. Later, engineers in the 1960s diverted the river for urban redevelopment, but the original riverbed was preserved as <b>Otonashi Shinsui Park</b>, maintaining the historical and aesthetic legacy of the waterfall. The river’s name, Otonashi, was derived from another Otonashi River in Kishū (Wakayama Prefecture) due to historical connections and copied topography.<br>
+              <br>
+
+              <h3><b>Cultural Significance</b></h3>
+              <br>
+
+              Both in religious and urban contexts, Otonashi Waterfall reflects <b>the integration of natural beauty with cultural and spiritual practice</b>. The legend of Ennin emphasizes meditation and harmony with nature, while the Edo-period depictions highlight human enjoyment of the riverscape. The term “Great Waterfall” applied to a relatively small cascade illustrates the cultural valorization of water features in Japanese aesthetics and urban life. These sites continue to attract visitors for both spiritual reflection and historical exploration.<br>
+              <br>
+              In summary, Otonashi Waterfall is historically significant both as a <b>spiritual site associated with Ennin’s chanting</b> and as a <b>cherished urban scenic location depicted in Edo-era art</b>, reflecting Japan’s long-standing tradition of blending natural landscapes with cultural meaning.<br>
+              <br>
+            </p>
+            </div>
+          </div>
+          </div>
+
+          <div class="kuramadera-temple-history" style="display: none;">
+          <h1>Kuramadera Temple</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="109.jpg" alt="Kuramadera Temple" class="featured-image" />
+            <p class="featured-caption"> Kuramadera Temple — A Historic Buddhist Temple in Kyoto</p>
+            </div>
+
+            <div class = "featured-text">
+              <p>
+              <br>
+                <h3><b>Early Origins</b></h3>
+              <br>
+
+                Kurama-dera was established in the <b>8th century</b>, around 770 AD, by the monk <b>Gantei</b> (also known as Ganchō), a disciple of the Chinese Buddhist master <b>Jianzhen (Ganjin)</b>. Legend states that Gantei was guided in a dream by Jianzhen to <b>Mount Kurama</b>, a site believed to harbor powerful spiritual energy. While exploring the mountain, he encountered supernatural challenges, including a threatening female oni, which were overcome through prayer to the deity <b>Bishamonten</b>, the Guardian of the North. This led him to establish a hermitage that eventually became the Kurama-dera Temple.<br>
+              <br>
+
+                <h3><b>Development and Buddhist Affiliation</b></h3>
+              <br>
+
+                Initially, the temple focused on meditation and spiritual training, becoming a <b>hub for esoteric Buddhist practices</b>. Over the centuries, it became affiliated with the <b>Tendai sect</b> and later switched between multiple Buddhist traditions. Important patronage came from the <b>Fujiwara family</b>, who sponsored the construction of more substantial temple structures and the worship of the <b>Thousand-Armed Kannon</b>, enhancing the temple’s religious prominence.<br>
+                <br>
+                Kurama-dera also became known for its <b>acquisition and preservation of important Buddhist statuary and treasures</b>, many of which were rescued from fires that repeatedly destroyed parts of the complex during the medieval era.<br>
+              <br>
+
+                <h3><b>Spiritual Legends and Cultural Significance</b></h3>
+              <br>
+
+                Mount Kurama and the temple hold deep cultural and spiritual significance in Japanese folklore. The mountain is famously associated with <b>tengu</b>, long-nosed guardian spirits of the forest, and is considered the birthplace of <b>reiki</b>, the energy healing practice developed later by Usui Mikao during a meditation retreat on the mountain. The temple developed unique religious teachings around the <b>Sonten trinity</b>, composed of <b>Bishamonten (sun), Kannon (love), and Gohōmaōson (earthly defender deity)</b>, blending Buddhist and esoteric mountain worship practices.<br>
+              <br>
+
+                <h3><b>Historical Figures and Legends</b></h3>
+                <br>
+
+                Kurama-dera is closely linked to <b>Minamoto no Yoshitsune</b>, a prominent Heian-period military figure. Yoshitsune was sent to the temple as a child for protection and monastic upbringing but secretly trained under a <b>tengu master</b>, Sōjōbō, learning martial arts in preparation for later campaigns during the Genpei War. This legend has cemented the temple’s reputation as a mystical and martial training site.<br>
+              <br>
+
+                <h3><b>Modern Era and Independence</b></h3>
+                <br>
+
+                In 1947, the abbot <b>Kouun Shigaraki</b> founded the <b>Kurama-kōkyō (Kurama School)</b>, establishing the temple as an independent religious body, separate from its traditional Tendai sect affiliation. Today, Kurama-dera retains a strong focus on <b>esoteric rituals, mountain worship, and spiritual energy cultivation</b>, attracting pilgrims and tourists alike for meditation, contemplation, and cultural exploration.<br>
+                <br>
+                Kurama-dera’s long history, mystical legends, and continued spiritual practices contribute to its recognition as a <b>unique and influential site</b> in Japanese Buddhism and cultural heritage.<br>
+
+              <br>
+              </p>
+            </div>
+          </div>
+          </div>
+
+          <div class="tengu-statue-history" style="display: none;">
+          <h1>Tengu Statue</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="112.jpg" alt="Tengu Statue" class="featured-image" />
+            <p class="featured-caption"> Tengu Statue — A Symbolic Figure in Japanese Folklore and Religion
+              </div>
+
+            <div class = "featured-text">
+              <p>
+                <br>
+                <h3><b>Origins and Cultural Roots</b></h3>
+                <br>
+
+                Tengu (天狗) are legendary creatures in Japanese folklore, originally depicted as bird-like beings or canine spirits, influenced by Chinese "heavenly dogs" (tiāngǒu) and possibly the Hindu eagle deity Garuda. Early Japanese texts such as the Nihon Shoki (720 CE) and Konjaku Monogatari documented tengu as ominous or vengeful spirits associated with arrogance, pride, and mischief. During the Heian and Kamakura periods, depictions evolved from kite- or bird-like shapes into more anthropomorphic forms, wearing the robes and distinctive headgear of mountain ascetics known as yamabushi.
+                <br>
+
+                <h3><b>Evolution of Statue Depictions</b></h3>
+                <br>
+
+                By the Edo period, the long-nosed daitengu (大天狗) emerged as the most iconic figure, symbolizing both protection and pride. These statues often feature:
+                <b>Red faces with elongated noses</b>, emphasizing their supernatural nature.
+                <b>Yamabushi attire</b>, including the tokin hat and pompom sash (yuigesa), reflecting the tengu’s connection to ascetic practices of Shugendō.
+                <b>Accessories</b> like a feathered fan (hauchiwa) indicating control over wind, or one-toothed wooden clogs (geta), linked to spiritual and ritual symbolism.
+                Smaller statues, called kotengu or karasu-tengu (烏天狗), retain a more bird-like appearance with crow-like beaks, often acting as assistants to the larger daitengu statues.
+                <br>
+
+                <h3><b>Notable Tengu Statues in Japan</b></h3>
+                <br>
+
+                Tengu statues are commonly placed at temples and mountain sites, serving as guardians and symbols of supernatural protection:
+                <br>
+                <b>Kurama-dera Temple:</b> Features the famous daitengu of Mount Kurama, associated with teaching famous warriors like Minamoto no Yoshitsune. The statues at Kurama display life-sized faces with noses often several meters long, representing the dual nature of the tengu as benevolent and potentially malevolent beings.
+                <br>
+                <b>Yakuo-in Temple on Mount Takao:</b> Hosts statues of both daitengu and karasu tengu, showcasing their roles as protectors and spiritual guides.
+                <br>
+                <b>Saijō-ji Temple:</b> Features statues reflecting legends of master Dōryō-san transforming into a tengu to safeguard the temple and its worshippers forever.
+                <br>
+                These statues are not only religious symbols but also objects of art and folklore, often included in festivals, parades, and ritual offerings to honor the tengu and seek their protection.
+                <b></b>
+
+                <h3><b>Symbolism and Significance</b></h3>
+                <br>
+
+                Tengu statues symbolize the balance between divine protection and the caution against arrogance. They act as mountain guardians, teaching lessons through folklore, and serve as spiritual intermediaries in Shinto and Buddhist traditions. The long nose literally represented the anthropomorphized beak of early bird-like depictions, later becoming a cultural symbol of pride and vigilance against hubris.
+                In modern times, tengu statues also preserve Japan's cultural heritage, appearing in art, tourist sites, and popular culture, maintaining continuous relevance from ancient legend to contemporary society.
+                <br>
+
+                <h3><b>Conclusion</b></h3>
+                <br>
+
+                <b>Tengu statues trace their roots to early Japanese folklore, evolving from ominous, bird-like creatures to complex anthropomorphic guardians</b>, often displayed in temples and mountain shrines. Their distinctive features—long noses, feathered fans, and yamabushi attire—highlight the blend of myth, martial tradition, and spiritual significance, reflecting centuries of Japanese religious, cultural, and artistic development.
+
+                <br>
+              </p>
+              </div>
+              </div>
+              </div>
+
+          <div class="okazaki-castle-history" style="display: none;">
+          <h1>Okazaki Castle</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="113.jpg" alt="Okazaki Castle" class="featured-image" />
+            <p class="featured-caption"> Okazaki Castle — A Historic Japanese Castle in Aichi Prefecture
+            </div>
+
+            <div class = "featured-text">
+              <p>
+                <br>
+                <h3><b>Origins and Early History</b></h3>
+                <br>
+
+                Okazaki Castle was originally established in <b>1455</b> as a wooden fortification by <b>Saigo Tsugiyori</b> in the Myodaiji area of Okazaki. Later, in <b>1524</b>, <b>Matsudaira Kiyoyasu</b>, the grandfather of Tokugawa Ieyasu, reconstructed and moved the castle to its current location, using it as a base to consolidate power in the Mikawa province. The castle was initially known as "Ryūjō" or "Dragon Castle".<br>
+                <br>
+
+                <h3><b>Connection to Tokugawa Ieyasu</b></h3>
+                <br>
+
+                <b>Tokugawa Ieyasu</b> (originally Matsudaira Takechiyo) was <b>born at Okazaki Castle in 1542</b>. During the Warring States period, Ieyasu spent much of his early life as a hostage to powerful clans, including the Imagawa and Oda, returning to Okazaki only as he began to assert his independence and consolidate regional control. In <b>1560</b>, following the Battle of Okehazama, Ieyasu regained possession of Okazaki Castle and later left it in the care of his son when he moved to Hamamatsu Castle. The castle thus played a pivotal role in his rise to power, eventually leading him to unify Japan and establish the Tokugawa shogunate in 1603.<br>
+                <br>
+
+                <h3><b>Edo Period Developments</b></h3>
+                <br>
+
+                During the <b>Edo period</b>, Okazaki Castle became the seat of the <b>Okazaki Domain</b>, first under close retainers like <b>Honda Yasushige</b>, and later under various clans including the Mizuno and Matsudaira families. Significant fortifications and castle town expansions were made, particularly under <b>Tanaka Yoshimasa</b>, who improved defenses and developed the area along the <b>Tōkaidō highway</b>, boosting the region's strategic and economic importance. A three-story donjon (main keep) was completed in <b>1617</b>.<br>
+                <br>
+
+                <h3><b>Meiji Era and Reconstruction</b></h3>
+                <br>
+
+                Following the <b>1617</b>, Okazaki Castle was surrendered by the last daimyō <b>Honda Tadanao</b> and <b>demolished in 1873</b> as part of government edicts for castle abolishment, with most of its land sold off. The <b>donjon was reconstructed in 1959</b> in reinforced concrete to preserve its historical legacy and promote tourism. Further restorations included the <b>Otemon Gate in 1993</b> and <b>east corner yagura in 2010</b>. The castle is now surrounded by <b>Okazaki Park</b>, which hosts cherry blossoms, wisteria, and seasonal events, and houses the <b>Ieyasu and Mikawa Bushi Museum</b>, showcasing artifacts related to Ieyasu and the Mikawa samurai.<br>
+                <br>
+
+
+                <h3><b>Cultural and Historical Significance</b></h3>
+                <br>
+
+                Okazaki Castle is celebrated as one of the <b>100 Fine Castles</b> of Japan and is both a <b>historical landmark and cultural hub</b>. It provides insights into Ieyasu's early life, the castle’s military and architectural features, and the development of the surrounding town. The castle grounds host traditional performances, festivals, and exhibitions, combining education with cultural preservation.<br>
+                <br>
+
+                <h3><b>Key Events Timeline</b></h3>
+                <br>
+                <b>1455</b> – Earthen fort built by Saigo Tsugiyori <br> 
+                <b>1524</b> – Reconstructed by Matsudaira Kiyoyasu <br>
+                <b>1542</b> – Birth of Tokugawa Ieyasu <br>
+                <b>1560</b> – Regained by Ieyasu after Battle of Okehazama <br>
+                <b>1600-1603</b> – Castle flourishes under Ieyasu and Tokugawa Shogunate establishment <br>
+                <b>1617</b> – Completion of main donjon <br>
+                <b>1873</b> – Demolition under Meiji government <br>
+                <b>1959</b> – Donjon reconstructed <br>
+                <b>2006</b> – Recognized as one of 100 Fine Castles of Japan <br>
+                Today, Okazaki Castle stands as a <b>symbol of Japanese history</b>, connecting visitors to the birthplace of Ieyasu, the samurai culture of Mikawa, and Japan's feudal heritage, while offering scenic beauty and cultural experiences.<br>
+
+                <br>
+              </p>
+            </div>
+          </div>
+          </div>
+
+          <div class="daijuji-temple-history" style="display: none;">
+          <h1>Daijuji Temple</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="116.jpg" alt="Daijuji Temple" class="featured-image" />
+            <p class="featured-caption"> Daijuji Temple — A Historic Buddhist Temple in Aichi Prefecture
+            </div>
+
+            <div class = "featured-text">
+              <p>
+                <br>
+                <h3><b>Founding and Early History</b></h3>
+                <br>
+
+                Daijuji Temple, located in Okazaki, Aichi Prefecture, Japan, was established in 1475 by <b>Matsudaira Chikatada</b>, the fourth generation head of the Matsudaira clan, as a family temple to honor fallen clan members and war dead. The temple belongs to the Jōdo-shū sect of Buddhism and was intended to be a spiritual center for the Matsudaira lineage, which later became the Tokugawa family. The name “Daiju” signifies “Shogun” in Chinese characters, reflecting the founder's aspiration for the Matsudaira clan to produce a future shogun.<br>
+                <br>
+
+                <h3><b>Connection to the Tokugawa Clan</b></h3>
+                <br>
+
+                Daijuji Temple served as the <b>family temple for both the Matsudaira and Tokugawa clans</b>, the latter of which ruled Japan from 1600 to 1868. It houses <b>memorial tablets (ihai) of the Tokugawa shoguns</b>, each representing the physical height of the ruler, as well as life-sized Buddhist memorials. The temple also hosts a <b>wooden statue of Tokugawa Ieyasu</b>, the founder of the Tokugawa Shogunate.<br>
+                <br>
+
+
+                <h3><b>Architectural and Cultural Significance</b></h3>
+                <br>
+
+                The temple's grounds include <b>important cultural properties</b>, such as the Tahōtō pagoda built by <b>Matsudaira Kiyoyasu</b>, grandfather of Ieyasu, and screen paintings by the artist Reizei Tamechika. Its strategic placement provides a <b>clear vista line to Okazaki Castle</b>, underscoring the close historical and visual link between the temple and Tokugawa Ieyasu’s birthplace. The pagoda and main hall have been preserved exceptionally well, retaining architectural features from the Muromachi period.<br>
+                <br>
+
+
+                <h3><b>Role in Tokugawa Ieyasu’s Life</b></h3>
+                <br>
+
+                Daijuji Temple is noted for its critical role during <b>Tokugawa Ieyasu’s early life</b>. After the <b>Battle of Okehazama in 1560</b>, in which Imagawa Yoshimoto was killed, Ieyasu, then under Imagawa’s command, fled to Daijuji Temple intending to end his life. Persuaded by the head priest, he abandoned the act and declared the Matsudaira clan’s independence from the Imagawa, marking a turning point in his path to becoming shogun. Later, Ieyasu and his descendants contributed to the temple’s expansion and preservation, cementing its status as a Tokugawa family temple.<br>
+                <br>
+
+
+                <h3><b>Legacy</b></h3>
+                <br>
+
+                Today, Daijuji Temple <b>remains a site of historical and cultural importance</b>, attracting visitors who wish to appreciate the temple’s architectural beauty, the memorial tablets of Tokugawa shoguns, and the enduring connection between the Matsudaira lineage and Japan’s unification under Tokugawa rule. It continues to honor the spiritual and historical legacy of the clan, preserving the traditions and memory of its influential members.<br>
+
+                <br>
+              </p>
+            </div>
+          </div>
+          </div>
+
+
+          <div class="fushimi-inari-shrine-history" style="display: none;">
+          <h1>Fushimi Inari Shrine</h1>
+          <div class="featured-inner">
+          <div class="featured-image-container">
+            <img src="119.jpg" alt="Fushimi Inari Shrine" class="featured-image" />
+            <p class="featured-caption"> Fushimi Inari Shrine — A Historic Shinto Shrine in Kyoto
+            </div>
+
+            <div class = "featured-text">
+              <p>
+                <br>
+                <h3><b>Origins and Founding</b></h3>
+                <br>
+
+                Fushimi Inari Taisha traces its origins back to the Nara period, specifically in 711 AD, when a man named Irogu-no-Hatano-kimi enshrined <b>Inari Ōkami</b>, the deity of rice, on one of the three peaks of Mount Inari in southwest Kyoto. According to legend, an arrow shot at a rice cake transformed into a white bird that flew to a mountain peak where rice miraculously grew, symbolizing fertility and abundance. This auspicious event led to the establishment of the shrine and marked the connection between the deity and agricultural prosperity.<br>
+                Initially, the shrine was located on Inariyama Hill but was relocated in 816 AD to its current location near the base of Mount Inari. Early records indicate that the shrine gained imperial patronage during the Heian period (794–1185), with emperors and noble families making offerings for blessings of prosperity and national stability.<br>
+                <br>
+
+                <h3><b>Historical Developments and Imperial Recognition</b></h3>
+                <br>
+
+                Fushimi Inari Shrine was officially recorded in historical texts such as the <b>Engishiki Jinmyocho</b> in 927, recognizing it as one of the highest-ranking shrines in Japan. In 942, the shrine was elevated to the highest rank for Shinto shrines, reflecting its spiritual and political importance. Over the siglos, notable figures, including Emperor Godaigo and Toyotomi Hideyoshi, played key roles in the shrine’s history; Hideyoshi notably donated the Romon Gate in 1589 to pray for his mother’s recovery from illness.<br>
+                <br>
+
+                <h3><b>Destruction, Reconstruction, and Preservation</b></h3>
+                <br>
+
+                Throughout its history, the shrine faced multiple challenges, including:
+                <br>
+
+                <b>1467-1468:</b> Buildings destroyed during the Onin War.<br>
+                <b>1499:</b> Shrine reconstructions established the main hall seen today.<br>
+                <b>1589:</b> Construction of the Romon (tower) Gate by Toyotomi Hideyoshi.<br>
+                <b>Meiji Period:</b> Designated a Kanpei-taisha under government control, reaffirming its status.<br>
+                <b>1909:</b> The main shrine building was designated a National Treasure, now an Important Cultural Property.<br>
+                <br>
+
+                The shrine celebrated major anniversaries such as its <b>1250th in 1961</b> and <b>1300th in 2011</b>, highlighting its longstanding cultural and religious significance.<br>
+                <br>
+
+                <h3><b>Cultural and Religious Significance</b></h3>
+                <br>
+
+                Fushimi Inari Shrine is the head shrine of approximately <b>30,000 Inari shrines</b> across Japan. Inari is revered not only as a god of rice and agriculture but also as a protector of business, inspiring merchant worship. The shrine’s famous <b>Senbon Torii</b> consists of thousands of red vermilion gates donated by individuals and businesses to express gratitude or request blessings. Fox statues, called kitsune, are also prominent as messengers of Inari, often depicted holding keys to rice granaries, symbolizing protection and prosperity.<br>
+                <br>
+
+
+                <h3><b>Modern Legacy</b></h3>
+                <br>
+
+                Today, Fushimi Inari Taisha is a major tourist and pilgrimage destination, attracting millions for the New Year prayers and various <b>annual festivals</b>. Its trails up Mount Inari, lined with torii gates and smaller shrines, offer both spiritual and cultural experiences, traversing a 4-kilometer path culminating at the mountain’s summit. The site continues to embody Japan’s rich spiritual heritage, agricultural tradition, and cultural artistry.<br>
+               <br>
+                In summary, Fushimi Inari Shrine has persisted for<b> over 1300 years</b>, surviving wars, natural disasters, and societal changes, and remains a <b>symbol of prosperity, protection, and devotion</b> in Japanese culture.<br>
+
+                <br>
+              </p>
+            </div>
+          </div>
+          </div>
+
+  
+    
+  </section>
+
+  <section id = "Contact" class = "contact-section">
+    <h2 class = "contact-title">Contact Us</h2>
+    <div class = contact-content>
+      <ul class = "contact-info-list">
+      <li class = "contact-info">
+        <i class = "fa-solid fa-location-crosshairs"></i>
+          <p>Pilipog Cordova Cebu</p>
+      </li>
+
+      <li class = "contact-info">
+        <i class = "fa-regular fa-envelope"></i>
+          <p>romeljaspernamcatcat@gmail.com</p>
+      </li>
+
+      <li class = "contact-info">
+        <i class = "fa-solid fa-phone"></i>
+          <p>+639455845176</p>
+      </li>
+      </ul>
+
+    </div>
+    </div>
+
+  </section>
+  <footer class = footer-section>
+    <div class = "footer-content">
+      <p class = "copyright-text">© Acer</p>
+      <div class="social-link-list">
+        <a href="https://www.facebook.com/romeljasper.namocatcat" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://x.com/ACER1756" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+
+        <a href="https://www.instagram.com/houtarou446/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <p class="policy-text"></p>
+        <a href="#" class="policy-link">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>

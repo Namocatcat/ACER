@@ -1,0 +1,2206 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans",
+    "Helvetica Neue", sans-serif;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 51, 153, 1) 0%,     /* deep space blue */
+    rgba(51, 102, 204, 1) 20%,  /* blue */
+    rgba(102, 0, 204, 1) 40%,   /* violet */
+    rgba(178, 102, 255, 1) 60%, /* neon purple */
+    rgba(255, 105, 180, 1) 80%, /* hot pink */
+    rgba(255, 182, 193, 1) 100% /* light cherry blossom pink */
+  );
+  color: #333;
+}
+
+
+
+/* Navigation Styles */
+.navigation {
+  /* Reverting navigation background to original coral color */
+ 
+  height: 112px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 170px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 4rem;
+  align-items: center;
+}
+
+.menu-link {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.menu-link:hover {
+  color:rgba(255, 215, 0, 1);
+}
+
+/* Hero Section Styles */
+.hero-section {
+  padding: 4rem 2rem;
+  min-height: calc(100vh - 112px);
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  margin-top: 0;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Discover Title with Animated Gradient */
+.discover-title {
+  font-size: 3rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 1rem;
+  border-radius: 50px;
+  background: linear-gradient(to right, #656565, #7f42a7, #6600c5, #5300a0, #757575, #656565);
+  background-size: 200%;
+  animation: animationGradient 2.5s linear infinite;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  background-clip: text;
+  --background-clip: text;
+  color: transparent;
+  --text-fill-color: transparent;
+  transition: all 0.5s ease;
+}
+
+.discover-title:hover {
+  background: #5300a0;
+  background-clip: text;
+  --background-clip: text;
+  color: transparent;
+  --text-fill-color: transparent;
+}
+
+@keyframes animationGradient {
+  to {
+    background-position: 200%;
+  }
+}
+
+.hero-subtitle {
+  font-size: 2rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color:rgba(0, 255, 255, 1);
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* Adding button styles for hero section */
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background-color: #5300a0;
+  color: white;
+  box-shadow: 0 4px 12px rgba(83, 0, 160, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #6600c5;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(83, 0, 160, 0.4);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #5300a0;
+  border: 2px solid #5300a0;
+}
+
+.btn-secondary:hover {
+  background-color: #5300a0;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(83, 0, 160, 0.3);
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Reverting image container background to coral */
+ 
+  border-radius: 50px;
+  padding: 2rem;
+}
+
+.japan-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* About Section Styles */
+.about-section {
+  width: 100%;
+  
+  padding: 4rem 2rem;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fuji-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 1rem;
+}
+
+.about-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* About ACER Title with Animated Gradient */
+.about-title {
+  font-size: 3rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  background: linear-gradient(to right, #656565, #7f42a7, #6600c5, #5300a0, #757575, #656565);
+  background-size: 200%;
+  animation: animationGradient 2.5s linear infinite;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  background-clip: text;
+  --background-clip: text;
+  color: transparent;
+  --text-fill-color: transparent;
+  transition: all 0.5s ease;
+}
+
+.about-title:hover {
+  background: #5300a0;
+  background-clip: text;
+  --background-clip: text;
+  color: transparent;
+  --text-fill-color: transparent;
+}
+
+.about-description {
+  font-size: 1.125rem;
+  color: #1f2937;
+  line-height: 1.8;
+}
+
+/* Album Section Styles */
+.album-section {
+  min-height: 95vh;
+  padding: 5rem 0.5rem;
+  width: 100vw;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  padding-left: 0;
+  padding-right: 0;
+}
+  text-align: center;
+  scroll-margin-top: 112px; /* Match the height of the sticky header */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(255,182,193,0.4) 0%, rgba(255,160,160,0.3) 50%, rgba(255,192,203,0.2) 100%);
+}
+
+.album-container {
+  max-width: 1800px;
+  width: 96vw;
+  margin: 0 auto;
+  padding-left: 2vw;
+  padding-right: 2vw;
+}
+
+.album-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.album-description {
+  font-size: 1.125rem;
+  color: #4a5568;
+  margin-top: 1rem;
+}
+
+.dropdown-container {
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Dropdown & panels styles */
+.city-dropdown {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dropdown-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem 2rem;
+  background: linear-gradient(to right, #ff6b6b, #ff8c6b);
+  color: white;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255,107,107,0.2);
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.dropdown-toggle-input {
+  position: absolute;
+  left: -9999px;
+}
+
+.dropdown-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255,107,107,0.3);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 0.5rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  transform: translate(-50%, 0);
+  z-index: 1000;
+}
+
+/* Close button inside dropdown menus */
+.dropdown-menu .dropdown-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #5300a0;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+.dropdown-menu .dropdown-close:hover {
+  background: rgba(83,0,160,0.06);
+}
+
+/* Panel close (district panels) - reuse look but placed inside panels */
+.panel-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #5300a0;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  z-index: 10;
+}
+.tokyo-options, .kyoto-options {
+  position: relative; /* so .panel-close can position inside */
+}
+.panel-close:hover {
+  background: rgba(83,0,160,0.06);
+}
+
+/* Show dropdown menu when checkbox is checked */
+.dropdown-toggle-input:checked ~ .city-dropdown .dropdown-menu,
+.dropdown-toggle-input:checked ~ .history-dropdown .dropdown-menu {
+  display: block !important;
+  animation: dropdownFade 0.2s ease-in-out;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: rgba(255,107,107,0.1);
+}
+
+.dropdown-item input[type="radio"] {
+  display: none;
+}
+
+/* Tokyo & Kyoto district panels */
+.tokyo-options,
+.kyoto-options {
+  display: none;
+  margin-top: 1rem;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* When JS toggles the 'show' class, make the panels visible */
+.tokyo-options.show,
+.kyoto-options.show {
+  display: block;
+}
+
+.tokyo-options h3,
+.kyoto-options h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.tokyo-options ul,
+.kyoto-options ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.tokyo-options label,
+.kyoto-options label {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #4a5568;
+}
+
+.tokyo-options label:hover,
+.kyoto-options label:hover {
+  background: rgba(255,107,107,0.1);
+  color: #ff6b6b;
+}
+
+.tokyo-options input[type="radio"],
+.kyoto-options input[type="radio"] {
+  display: none;
+}
+
+/* Sublist styles */
+.sublist {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid rgba(255,107,107,0.2);
+  display: none !important; /* hidden by default; JS will add .show */
+}
+
+/* Show sublists when JS adds .show */
+.sublist.show {
+  display: block !important;
+}
+
+.sublist li {
+  margin: 0.5rem 0;
+}
+
+.sublist label {
+  font-size: 0.95rem;
+  padding: 0.5rem 0.75rem;
+}
+
+/* Place gallery styles */
+.galleries-container {
+  margin-top: 3rem;
+  max-width: 1800px;
+  width: 100%;
+  padding: 3.5rem 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.place-gallery {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.gallery-title {
+  font-size: 2rem;
+  color: #2d3748;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+/* Adjust grid for larger galleries */
+.akihabara-gallery .gallery-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+@media (min-width: 1200px) {
+  .akihabara-gallery .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.gallery-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Lightbox / Fullscreen gallery viewer */
+/* Lightbox overlay covers viewport */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.96);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+.lightbox-overlay.open {
+  visibility: visible;
+  opacity: 1;
+}
+.lightbox-content {
+  max-width: 100vw;
+  max-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+.lightbox-content img {
+  max-width: 90vw;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+  display: block;
+  background: #222;
+  object-fit: contain;
+}
+.lightbox-caption {
+  color: #fff;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 1.15rem;
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  padding: 8px 16px;
+}
+.lightbox-prev, .lightbox-next {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.44);
+  border: none;
+  color: #fff;
+  font-size: 38px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2001;
+  transition: background 0.2s;
+}
+.lightbox-prev { left: 30px; }
+.lightbox-next { right: 30px; }
+.lightbox-prev:hover, .lightbox-next:hover {
+  background: rgba(83,0,160,0.74);
+}
+.lightbox-close {
+  position: fixed;
+  top: 26px;
+  right: 36px;
+  background: rgba(0,0,0,0.32);
+  border: none;
+  color: #fff;
+  font-size: 32px;
+  cursor: pointer;
+  z-index: 2001;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox-close:hover {
+  background: rgba(83,0,160,0.74);
+}
+@media (max-width: 700px) {
+  .lightbox-content img {
+    max-width: 98vw;
+    max-height: 65vh;
+  }
+  .lightbox-prev, .lightbox-next {
+    width: 38px; height: 38px; font-size: 24px;
+  }
+  .lightbox-close {
+    width: 38px; height: 38px; font-size: 24px; right: 10px; top: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .gallery-img {
+    height: 250px;
+  }
+
+
+}
+
+/* History Section Styles */
+.history-section {
+  /* Make history occupy the viewport under the sticky header */
+  min-height: calc(95vh - var(--header-height));
+  padding: 5rem 0.5rem;
+  width: 100vw;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  padding-left: 0;
+  padding-right: 0;
+}
+  text-align: center;
+  scroll-margin-top: var(--header-height);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 2; /* sit above content that follows */
+  /* Solid opaque Blue → Violet gradient (no pink, fully opaque) */
+  background: linear-gradient(
+    to bottom,
+    #003399 0%,
+    #3366cc 50%,
+    #5500c8 100%
+  ) no-repeat fixed;
+  background-size: cover;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.history-section::after {
+  /* prevent inherited/background layering that could show body gradient */
+  display: none;
+}
+
+/* Aggressive hide removed so JS can toggle history panels (Imperial Palace, Tokyo Station, etc.).
+  Previously this used `display: none !important` which prevented `.visible` from showing blocks. */
+
+
+.history-container {
+  max-width: 1800px;
+  width: 96vw;
+  margin: 0 auto;
+  padding-left: 2vw;
+  padding-right: 2vw;
+  width: 100%;
+  flex: 1;
+  position: relative;
+  z-index: 3; /* container content should sit above history background */
+  background: transparent; /* don't inherit the body gradient */
+  isolation: isolate;
+  padding-bottom: 2.5rem; /* give space below history controls */
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.history-container h2 {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  text-align: center;
+  color: #2d3748;
+}
+
+.history-dropdown-container {
+  max-width: 300px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.history-dropdown {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.history-dropdown .dropdown-toggle {
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  background: linear-gradient(to right, #5300a0, #6600c5);
+  position: relative;
+  z-index: 3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.history-dropdown .dropdown-menu {
+  width: 100%;
+  min-width: unset;
+  font-size: 0.95rem;
+}
+
+.history-dropdown .dropdown-item {
+  padding: 0.5rem 1rem;
+}
+
+.history-content {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: rgb(255, 255, 255);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  width: 100%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 3;
+}
+
+.history-content h3 {
+  color: #2d3748;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.history-text {
+  color: #4a5568;
+  line-height: 1.8;
+}
+
+.history-text p {
+  margin-bottom: 1.5rem;
+}
+
+.history-text ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.history-text li {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.history-text li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #5300a0;
+}
+/* Active district style */
+.district-active {
+  background: rgba(255,107,107,0.1);
+  color: #ff6b6b;
+}
+
+/* Ensure history featured area and history content are hidden by default */
+.featured-history {
+  display: none;
+  opacity: 0;
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.featured-history.visible {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Layout for featured history: image centered below the H1 and text left-aligned below the image */
+.featured-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center the image */
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.featured-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Center captions shown under featured/history images */
+.featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.featured-history .featured-text {
+  width: 100%;
+  max-width: 880px;
+  text-align: left; /* keep text on the left side */
+  padding: 0 1rem;
+}
+
+/* Resize Tokyo Station picture (history content) to be slightly smaller */
+.tokyo-station-history .featured-image,
+.tokyo-station-history .history-image {
+  /* Increased size for better visibility in history section */
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+/* Ensure history content blocks still appear below the controls */
+.history-content-container {
+  margin-top: 1.5rem;
+}
+
+/* Imperial Palace: white background box matching history content sizing */
+.featured-history {
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  padding: 2rem;
+  /* Allow a wider container so the featured image can be larger */
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+
+
+/* Center the H1 in Tokyo Station history */
+.tokyo-station-history h1 {
+  text-align: center;
+}
+
+
+
+/* Make history content hidden by default (JS will toggle .visible) */
+.history-content {
+  display: none;
+  opacity: 0;
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.history-content.visible {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Imperial Palace: white background box matching history content sizing */
+.featured-history {
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 1.5rem auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Make imperial palace image same size as Tokyo Station images */
+.featured-history .featured-image,
+.imperial-palace-history .history-image {
+ width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+/* Center the H1 in Tokyo Station history */
+.tokyo-station-history h1 {
+  text-align: center;
+}
+
+/* Ensure H3 headings inside history content are left-aligned */
+.history-content .featured-text h3,
+.history-content h3 {
+  text-align: left;
+}
+
+/* Akihabara history: match Imperial Palace white-box and image sizing without changing HTML */
+.akihabara-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.akihabara-history h1 {
+  text-align: center;
+}
+.akihabara-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.akihabara-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.akihabara-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Ginza history: match Imperial Palace white-box and image sizing */
+.ginza-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+.ginza-history h1 {
+  text-align: center;
+}
+
+.ginza-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ginza-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.ginza-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Hamarikyu Gardens history: match Imperial Palace white-box and image sizing */
+.hamarikyu-gardens-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.hamarikyu-gardens-history h1 {
+  text-align: center;
+}
+
+.hamarikyu-gardens-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hamarikyu-gardens-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.hamarikyu-gardens-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Tsukiji Fish Market history: match Imperial Palace white-box and image sizing */
+.tsukiji-fish-market-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.tsukiji-fish-market-history h1 {
+  text-align: center;
+}
+
+.tsukiji-fish-market-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tsukiji-fish-market-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.tsukiji-fish-market-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Kabukiza Theatre history: match Tokyo Station white-box and image sizing */
+.kabukiza-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.kabukiza-history h1 {
+  text-align: center;
+}
+
+.kabukiza-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.kabukiza-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.kabukiza-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Nezu Museum history: match Tokyo Station white-box and image sizing */
+.nezu-museum-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.nezu-museum-history h1 {
+  text-align: center;
+}
+
+.nezu-museum-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nezu-museum-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.nezu-museum-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Zojoji Temple history: match Tokyo Station white-box and image sizing */
+.zojoji-temple-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.zojoji-temple-history h1 {
+  text-align: center;
+}
+
+.zojoji-temple-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.zojoji-temple-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.zojoji-temple-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Tokyo Tower history: match Tokyo Station white-box and image sizing */
+.tokyo-tower-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.tokyo-tower-history h1 {
+  text-align: center;
+}
+
+.tokyo-tower-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tokyo-tower-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.tokyo-tower-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Gyoen National Garden history: match Tokyo Station white-box and image sizing */
+.gyoen-national-garden-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.gyoen-national-garden-history h1 {
+  text-align: center;
+}
+
+.gyoen-national-garden-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gyoen-national-garden-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.gyoen-national-garden-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Kabukicho history: match Tokyo Station white-box and image sizing */
+.kabukicho-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.kabukicho-history h1 {
+  text-align: center;
+}
+
+.kabukicho-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.kabukicho-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.kabukicho-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Golden Gai history: match Tokyo Station white-box and image sizing */
+.golden-gai-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+}
+
+/* Shibuya Crossing history: match Tokyo Station white-box and image sizing */
+.shibuya-crossing-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.shibuya-crossing-history h1 {
+  text-align: center;
+}
+
+.shibuya-crossing-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.shibuya-crossing-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.shibuya-crossing-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+/* Meiji Shrine history: match Tokyo Station white-box and image sizing */
+.meiji-shrine-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.meiji-shrine-history h1 {
+  text-align: center;
+}
+
+.meiji-shrine-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.meiji-shrine-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.meiji-shrine-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+/* Yasaka Shrine history: match Tokyo Station white-box and image sizing */
+.yasaka-shrine-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.yasaka-shrine-history h1 {
+  text-align: center;
+}
+
+.yasaka-shrine-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.yasaka-shrine-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.yasaka-shrine-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+/* Kenninji Temple history: match Tokyo Station white-box and image sizing */
+.kenninji-temple-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.kenninji-temple-history h1 {
+  text-align: center;
+}
+
+.kenninji-temple-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.kenninji-temple-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.kenninji-temple-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Yasaka Pagoda history: match Tokyo Station white-box and image sizing */
+.yasaka-pagoda-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.yasaka-pagoda-history h1 {
+  text-align: center;
+}
+
+.yasaka-pagoda-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.yasaka-pagoda-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.yasaka-pagoda-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+/* Hachikō (Hatchiko) history: match Tokyo Station white-box and image sizing */
+.hatchiko-statue-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.hatchiko-statue-history h1 {
+  text-align: center;
+}
+
+.hatchiko-statue-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hatchiko-statue-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.hatchiko-statue-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+.golden-gai-history {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.golden-gai-history h1 {
+  text-align: center;
+}
+
+.golden-gai-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.golden-gai-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.golden-gai-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Kiyumizudera Temple history: match Tokyo Station white-box and image sizing */
+.kiyumizudera-temple-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.kiyumizudera-temple-history h1 {
+  text-align: center;
+}
+
+.kiyumizudera-temple-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.kiyumizudera-temple-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.kiyumizudera-temple-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Jakkoin Temple history: match Tokyo Station white-box and image sizing */
+.jakkoin-temple-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.jakkoin-temple-history h1 {
+  text-align: center;
+}
+
+.jakkoin-temple-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.jakkoin-temple-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.jakkoin-temple-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Otonashi Waterfalls history: match Tokyo Station white-box and image sizing */
+.otonashi-waterfalls-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.otonashi-waterfalls-history h1 {
+  text-align: center;
+}
+
+.otonashi-waterfalls-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.otonashi-waterfalls-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.otonashi-waterfalls-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Kuramadera Temple history: match Tokyo Station white-box and image sizing */
+.kuramadera-temple-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.kuramadera-temple-history h1 {
+  text-align: center;
+}
+
+.kuramadera-temple-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.kuramadera-temple-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.kuramadera-temple-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Tengu Statue history: match Tokyo Station white-box and image sizing */
+.tengu-statue-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.tengu-statue-history h1 {
+  text-align: center;
+}
+
+.tengu-statue-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tengu-statue-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.tengu-statue-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Okazaki Castle history: match Tokyo Station white-box and image sizing */
+.okazaki-castle-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.okazaki-castle-history h1 {
+  text-align: center;
+}
+
+.okazaki-castle-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.okazaki-castle-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.okazaki-castle-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Daijuji Temple history: match Tokyo Station white-box and image sizing */
+.daijuji-temple-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.daijuji-temple-history h1 {
+  text-align: center;
+}
+
+.daijuji-temple-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.daijuji-temple-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.daijuji-temple-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Fushimi Inari Shrine history: match Tokyo Station white-box and image sizing */
+.fushimi-inari-shrine-history {
+  margin-top: 1.5rem;
+  padding: 2rem;
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.fushimi-inari-shrine-history h1 {
+  text-align: center;
+}
+
+.fushimi-inari-shrine-history .featured-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.fushimi-inari-shrine-history .featured-image {
+  width: 70%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.fushimi-inari-shrine-history .featured-caption {
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Contact Section Styles */
+.contact-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,182,193,0.12));
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 1; /* sit below history so it doesn't overlap */
+  margin-top: 0; /* keep contact directly after history */
+  clip-path: inset(0); /* Ensure background stays within bounds */
+  border-top: 1px solid rgba(0,0,0,0.04); /* subtle separator */
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  color: #2d3748;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.contact-content {
+  display: flex;
+  gap: 64px;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.98);
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.contact-info-list {
+  list-style: none;
+  padding: 0;
+  flex: 1;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.contact-info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.contact-info i {
+  font-size: 1.5rem;
+  color: #5300a0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(83, 0, 160, 0.1);
+  border-radius: 50%;
+}
+
+.contact-info p {
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+
+/* Footer Styles */
+.footer-section {
+  background: #1a1a1a;
+  padding: 32px 0;
+  color: #fff;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.copyright-text {
+  font-size: 1rem;
+  color: #a0aec0;
+}
+
+.social-link-list {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.social-link {
+  color: #a0aec0;
+  font-size: 1.25rem;
+  transition: all 0.3s ease;
+  padding: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.social-link:hover {
+  color: white;
+  background: #5300a0;
+  transform: translateY(-2px);
+}
+
+.policy-link {
+  color: #a0aec0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  margin-left: 24px;
+  font-size: 0.9rem;
+}
+
+.policy-link:hover {
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 32px;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .social-link-list {
+    justify-content: center;
+  }
+
+  .policy-link {
+    margin-left: 0;
+    margin-top: 16px;
+    display: block;
+  }
+
+/* Center the history description above the dropdown menu */
+.history-section .dropdown-container .history-description {
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #5300a0;
+  margin-bottom: 1.2rem;
+  margin-top: 0;
+  letter-spacing: .01em;
+}
+
+
+
+}
+@keyframes dropdownEntry {
+  0% {
+    opacity: 0;
+    transform: translateY(-48px) scaleY(0.8);
+    filter: blur(4px);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(6px) scaleY(1.03);
+    filter: blur(0.5px);
+  }
+  80% {
+    transform: translateY(-3px) scaleY(0.98);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+    filter: blur(0);
+  }
+}
+
+/* Use on any main section to add entry animation on load */
+.page-entry-anim {
+  animation: dropdownEntry 0.9s cubic-bezier(0.22, 0.7, 0.4, 1.05);
+}
+
