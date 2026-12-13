@@ -2,6 +2,11 @@
 
 ACER is a travel-guide website that shows the beauty and history of Tokyo and Kyoto, Japan. It helps travelers learn about famous places and see pictures of them before they go, because planning ahead makes a trip smoother and the memories last longer.
 
+
+
+# Japan Page
+View the live site here: https://namocatcat.github.io/ACER/Japan.html
+
 ## Features
 
 - **Home:** a welcome section that invites visitors to start discovering Japan
